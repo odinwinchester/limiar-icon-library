@@ -1,0 +1,20 @@
+{
+  "app_id": "banco-do-brasil",
+  "display_name": "Banco do Brasil (BB)",
+  "package_names": [
+    "br.com.bb.android"
+  ],
+  "package_mapping_status": "verified_against_lawnicons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "lawnicons",
+  "source_repository": "https://github.com/LawnchairLauncher/lawnicons",
+  "source_file": "svgs/banco_do_brasil_bb.svg",
+  "source_revision": "0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7",
+  "license": "Apache-2.0",
+  "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
+  "attribution": "Lawnicons contributors",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/banco-do-brasil/lawnicons.svg",
+  "sha256": "fd42ed277690ae8ff18cbb43c0b320855c9662d1fb1997476cfd626ba8595307"
+}

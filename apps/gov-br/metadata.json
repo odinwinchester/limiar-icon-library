@@ -1,0 +1,20 @@
+{
+  "app_id": "gov-br",
+  "display_name": "gov.br",
+  "package_names": [
+    "br.gov.meugovbr"
+  ],
+  "package_mapping_status": "verified_against_lawnicons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "lawnicons",
+  "source_repository": "https://github.com/LawnchairLauncher/lawnicons",
+  "source_file": "svgs/gov_br.svg",
+  "source_revision": "0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7",
+  "license": "Apache-2.0",
+  "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
+  "attribution": "Lawnicons contributors",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/gov-br/lawnicons.svg",
+  "sha256": "bfc1996297108a7e2dc3973086c2898d4cf4d342d186fc2ef7573b043ed08111"
+}

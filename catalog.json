@@ -99,6 +99,81 @@
       "metadata": "apps/telegram/metadata.json",
       "sha256": "14775ae00c01870f5510176bdb6abbfee1f84644363c4fd8b2bb873e4f69e512",
       "availability": "ready"
+    },
+    {
+      "id": "banco-do-brasil-lawnicons",
+      "app_id": "banco-do-brasil",
+      "name": "Banco do Brasil (BB)",
+      "package_names": [
+        "br.com.bb.android"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/banco-do-brasil/lawnicons.svg",
+      "metadata": "apps/banco-do-brasil/metadata.json",
+      "sha256": "fd42ed277690ae8ff18cbb43c0b320855c9662d1fb1997476cfd626ba8595307",
+      "availability": "ready"
+    },
+    {
+      "id": "bradesco-lawnicons",
+      "app_id": "bradesco",
+      "name": "Bradesco",
+      "package_names": [
+        "com.bradesco"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/bradesco/lawnicons.svg",
+      "metadata": "apps/bradesco/metadata.json",
+      "sha256": "e34e6f2a62ac360a6083d77b7468bbdcfc54cd0f73d8728329a50adbc79931ee",
+      "availability": "ready"
+    },
+    {
+      "id": "c6-bank-lawnicons",
+      "app_id": "c6-bank",
+      "name": "C6 Bank",
+      "package_names": [
+        "com.c6bank.app"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/c6-bank/lawnicons.svg",
+      "metadata": "apps/c6-bank/metadata.json",
+      "sha256": "8f100406ac9ea1482a272db0581512f7e8c6e91d41b839b6a04bf6366bf619ee",
+      "availability": "ready"
+    },
+    {
+      "id": "caixa-tem-lawnicons",
+      "app_id": "caixa-tem",
+      "name": "CAIXA Tem",
+      "package_names": [
+        "br.gov.caixa.tem"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/caixa-tem/lawnicons.svg",
+      "metadata": "apps/caixa-tem/metadata.json",
+      "sha256": "e56cc47fb90e70796c9d63aa5e44199f6c9dcf38ccef6f722d4385a3f715d3b5",
+      "availability": "ready"
+    },
+    {
+      "id": "gov-br-lawnicons",
+      "app_id": "gov-br",
+      "name": "gov.br",
+      "package_names": [
+        "br.gov.meugovbr"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/gov-br/lawnicons.svg",
+      "metadata": "apps/gov-br/metadata.json",
+      "sha256": "bfc1996297108a7e2dc3973086c2898d4cf4d342d186fc2ef7573b043ed08111",
+      "availability": "ready"
     }
   ],
   "collections": []

@@ -1,0 +1,20 @@
+{
+  "app_id": "caixa-tem",
+  "display_name": "CAIXA Tem",
+  "package_names": [
+    "br.gov.caixa.tem"
+  ],
+  "package_mapping_status": "verified_against_lawnicons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "lawnicons",
+  "source_repository": "https://github.com/LawnchairLauncher/lawnicons",
+  "source_file": "svgs/caixa_tem.svg",
+  "source_revision": "0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7",
+  "license": "Apache-2.0",
+  "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
+  "attribution": "Lawnicons contributors",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/caixa-tem/lawnicons.svg",
+  "sha256": "e56cc47fb90e70796c9d63aa5e44199f6c9dcf38ccef6f722d4385a3f715d3b5"
+}

@@ -37,6 +37,36 @@
       "app_id": "telegram",
       "source": "Lawnicons appfilter.xml",
       "status": "verified"
+    },
+    {
+      "package_name": "br.com.bb.android",
+      "app_id": "banco-do-brasil",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.bradesco",
+      "app_id": "bradesco",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.c6bank.app",
+      "app_id": "c6-bank",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "br.gov.caixa.tem",
+      "app_id": "caixa-tem",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "br.gov.meugovbr",
+      "app_id": "gov-br",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
     }
   ],
   "unmapped_apps": []

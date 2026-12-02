@@ -1,0 +1,20 @@
+{
+  "app_id": "c6-bank",
+  "display_name": "C6 Bank",
+  "package_names": [
+    "com.c6bank.app"
+  ],
+  "package_mapping_status": "verified_against_lawnicons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "lawnicons",
+  "source_repository": "https://github.com/LawnchairLauncher/lawnicons",
+  "source_file": "svgs/c6_bank.svg",
+  "source_revision": "0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7",
+  "license": "Apache-2.0",
+  "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
+  "attribution": "Lawnicons contributors",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/c6-bank/lawnicons.svg",
+  "sha256": "8f100406ac9ea1482a272db0581512f7e8c6e91d41b839b6a04bf6366bf619ee"
+}
