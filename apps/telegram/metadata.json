@@ -1,18 +1,20 @@
 {
   "app_id": "telegram",
   "display_name": "Telegram",
-  "package_names": [],
-  "package_mapping_status": "needs_manual_confirmation",
+  "package_names": [
+    "org.telegram.messenger"
+  ],
+  "package_mapping_status": "verified_against_lawnicons_appfilter",
   "icon_style": "monochrome_outline",
   "format": "svg",
   "source": "lawnicons",
   "source_repository": "https://github.com/LawnchairLauncher/lawnicons",
   "source_file": "svgs/telegram.svg",
-  "source_revision": "develop",
+  "source_revision": "0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7",
   "license": "Apache-2.0",
   "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
   "attribution": "Lawnicons contributors",
   "modifications": "None; original SVG copied unchanged.",
   "file": "apps/telegram/lawnicons.svg",
-  "sha256": "9689f1bc61becfafcd79be8d91065c3523264e61120411a71f785d64f773b4e4"
+  "sha256": "14775ae00c01870f5510176bdb6abbfee1f84644363c4fd8b2bb873e4f69e512"
 }
