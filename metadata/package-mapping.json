@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "note": "Map exact Android application IDs (package names) to library app IDs. Do not identify apps by display name alone.",
+  "packages": []
+}
