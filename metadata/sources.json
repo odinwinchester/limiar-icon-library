@@ -4,13 +4,14 @@
     {
       "id": "lawnicons",
       "name": "Lawnicons",
-      "repository": "https://github.com/lawnchairLauncher/lawnicons",
+      "repository": "https://github.com/LawnchairLauncher/lawnicons",
       "license": "Apache-2.0",
       "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
+      "source_revision": "0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7",
       "content_scope": "Application-specific themed icons; inspect any per-file notices before importing.",
       "import_status": "pilot_imported",
       "imported_assets": 6,
-      "note": "Six original SVG assets imported for pilot; Telegram package mapping still needs confirmation."
+      "note": "Six original SVG assets imported and byte-checked against Lawnicons commit 0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7; package mappings verified against appfilter.xml."
     },
     {
       "id": "fluent-ui",
