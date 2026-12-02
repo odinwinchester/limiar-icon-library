@@ -6,16 +6,16 @@ Este documento resume as fontes usadas ou avaliadas. A licença efetiva deve ser
 
 | Fonte | Licença declarada | Escopo considerado | Situação |
 |---|---|---|---|
-| Lawnicons | Apache-2.0 | Ícones específicos de aplicativos | **Piloto importado:** seis SVGs originais em `apps/`; texto da licença em `licenses/Apache-2.0/LAWNICONS.txt` |
+| Lawnicons | Apache-2.0 | Ícones específicos de aplicativos | **Importados:** vinte SVGs originais em `apps/`; texto da licença em `licenses/Apache-2.0/LAWNICONS.txt` |
 | Fluent UI System Icons | MIT | Ícones de sistema/interface | Pendente de seleção |
 | Phosphor | MIT | Ícones de interface | Pendente de seleção |
 | Iconoir | MIT | Ícones de interface | Pendente de seleção |
 | Myna UI Icons | MIT (a confirmar no repositório e nos arquivos selecionados) | Ícones de interface | Pendente de validação |
 | Arcticons | CC BY-SA 4.0 para os desenhos; GPL-3.0 para o código do aplicativo | Somente os desenhos estão em consideração | Pendente de seleção e atribuição |
 
-## Lawnicons — primeiro lote
+## Lawnicons — 20 ícones importados
 
-Foram importados sem alteração os SVGs de TikTok, WhatsApp, Instagram, Facebook, YouTube e Telegram. Cada pasta contém o SVG e seu `metadata.json`, com atribuição a **Lawnicons contributors**, URL do repositório, caminho do arquivo de origem, revisão upstream, licença Apache-2.0, package name e SHA-256.
+Foram importados sem alteração os SVGs de TikTok, WhatsApp, Instagram, Facebook, YouTube, Telegram, Banco do Brasil, Bradesco, C6 Bank, CAIXA Tem, gov.br, iFood, Inter, Itaú, Mercado Pago, Nubank, PagBank, PicPay, Shopee e 99. Cada pasta contém o SVG e seu `metadata.json`, com atribuição a **Lawnicons contributors**, URL do repositório, caminho do arquivo de origem, revisão upstream, licença Apache-2.0, package name e SHA-256.
 
 A revisão upstream registrada é:
 
