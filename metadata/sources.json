@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "lawnicons",
+      "name": "Lawnicons",
+      "repository": "https://github.com/lawnchairLauncher/lawnicons",
+      "license": "Apache-2.0",
+      "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
+      "content_scope": "Application-specific themed icons; inspect any per-file notices before importing.",
+      "import_status": "pending"
+    },
+    {
+      "id": "fluent-ui",
+      "name": "Fluent UI System Icons",
+      "repository": "https://github.com/microsoft/fluentui-system-icons",
+      "license": "MIT",
+      "license_file": "licenses/MIT/FLUENT-UI.txt",
+      "content_scope": "General interface/system icons.",
+      "import_status": "pending"
+    },
+    {
+      "id": "phosphor",
+      "name": "Phosphor Icons",
+      "repository": "https://github.com/phosphor-icons/homepage",
+      "license": "MIT",
+      "license_file": "licenses/MIT/PHOSPHOR.txt",
+      "content_scope": "General interface icons.",
+      "import_status": "pending"
+    },
+    {
+      "id": "iconoir",
+      "name": "Iconoir",
+      "repository": "https://github.com/iconoir-icons/iconoir",
+      "license": "MIT",
+      "license_file": "licenses/MIT/ICONOIR.txt",
+      "content_scope": "General interface icons.",
+      "import_status": "pending"
+    },
+    {
+      "id": "mynaui",
+      "name": "Myna UI Icons",
+      "repository": "https://github.com/praveenjuge/mynaui-icons",
+      "license": "MIT",
+      "license_file": "licenses/MIT/MYNAUI.txt",
+      "content_scope": "General interface icons.",
+      "import_status": "pending"
+    },
+    {
+      "id": "arcticons",
+      "name": "Arcticons",
+      "repository": "https://github.com/Arcticons-Team/Arcticons",
+      "license": "CC-BY-SA-4.0",
+      "license_file": "licenses/CC-BY-SA-4.0/ARCTICONS-ICONS-LICENSE-URL.txt",
+      "content_scope": "Icon artwork is CC BY-SA 4.0. Project source code is GPL-3.0 and is not being imported.",
+      "import_status": "pending"
+    }
+  ]
+}
