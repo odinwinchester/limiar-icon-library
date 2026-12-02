@@ -8,7 +8,9 @@
       "license": "Apache-2.0",
       "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
       "content_scope": "Application-specific themed icons; inspect any per-file notices before importing.",
-      "import_status": "pending"
+      "import_status": "pilot_imported",
+      "imported_assets": 6,
+      "note": "Six original SVG assets imported for pilot; Telegram package mapping still needs confirmation."
     },
     {
       "id": "fluent-ui",
