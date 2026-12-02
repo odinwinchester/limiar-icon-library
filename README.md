@@ -27,10 +27,24 @@ Mapeamentos do primeiro lote Lawnicons, verificados no `appfilter.xml` da fonte:
 | Facebook | `com.facebook.katana` |
 | YouTube | `com.google.android.youtube` |
 | Telegram | `org.telegram.messenger` |
+| Banco do Brasil (BB) | `br.com.bb.android` |
+| Bradesco | `com.bradesco` |
+| C6 Bank | `com.c6bank.app` |
+| CAIXA Tem | `br.gov.caixa.tem` |
+| gov.br | `br.gov.meugovbr` |
+| iFood | `br.com.brainweb.ifood` |
+| Inter | `br.com.intermedium` |
+| Itaú | `com.itau` |
+| Mercado Pago | `com.mercadopago.wallet` |
+| Nubank | `com.nu.production` |
+| PagBank | `br.com.uol.ps.myaccount` |
+| PicPay | `com.picpay` |
+| Shopee | `com.shopee.br` |
+| 99 | `com.taxis99` |
 
-## Primeiro lote importado
+## Ícones importados
 
-Há seis SVGs originais do Lawnicons em `apps/`: TikTok, WhatsApp, Instagram, Facebook, YouTube e Telegram. Os seis arquivos foram comparados byte por byte com os SVGs correspondentes na revisão registrada em `metadata/sources.json`.
+Há vinte SVGs originais do Lawnicons em `apps/`: TikTok, WhatsApp, Instagram, Facebook, YouTube, Telegram e 14 aplicativos brasileiros (Banco do Brasil, Bradesco, C6 Bank, CAIXA Tem, gov.br, iFood, Inter, Itaú, Mercado Pago, Nubank, PagBank, PicPay, Shopee e 99). Os arquivos foram conferidos com os SVGs correspondentes na revisão registrada em `metadata/sources.json`.
 
 Os metadados de cada ícone registram a fonte, arquivo de origem, revisão imutável, licença, atribuição, package name e SHA-256 dos bytes distribuídos. O catálogo usa esses hashes para permitir a verificação do arquivo após o download.
 
