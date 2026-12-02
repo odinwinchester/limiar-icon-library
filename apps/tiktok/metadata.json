@@ -1,0 +1,20 @@
+{
+  "app_id": "tiktok",
+  "display_name": "TikTok",
+  "package_names": [
+    "com.zhiliaoapp.musically"
+  ],
+  "package_mapping_status": "verified_against_lawnicons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "lawnicons",
+  "source_repository": "https://github.com/LawnchairLauncher/lawnicons",
+  "source_file": "svgs/tiktok.svg",
+  "source_revision": "develop",
+  "license": "Apache-2.0",
+  "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
+  "attribution": "Lawnicons contributors",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/tiktok/lawnicons.svg",
+  "sha256": "c7e98352853365b49e923365f8e28cb04d4d5bfd5b36941d4317cd03014f3c57"
+}
