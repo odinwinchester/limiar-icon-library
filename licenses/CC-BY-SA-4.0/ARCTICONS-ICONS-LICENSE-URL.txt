@@ -1,0 +1,8 @@
+Arcticons icon artwork license: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+
+Official legal code (plain text): https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+Canonical license page: https://creativecommons.org/licenses/by-sa/4.0/
+
+Arcticons project README states that all icons are licensed under CC BY-SA 4.0. The Arcticons repository code is GPL-3.0; this library is not importing that application code. For each imported icon, preserve available author/copyright notices, identify modifications, and link to this license. Any adapted artwork distributed must comply with ShareAlike.
+
+Source: https://github.com/Arcticons-Team/Arcticons
