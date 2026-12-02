@@ -1,5 +1,43 @@
 {
   "schema_version": 1,
   "note": "Map exact Android application IDs (package names) to library app IDs. Do not identify apps by display name alone.",
-  "packages": []
+  "packages": [
+    {
+      "package_name": "com.zhiliaoapp.musically",
+      "app_id": "tiktok",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.whatsapp",
+      "app_id": "whatsapp",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.instagram.android",
+      "app_id": "instagram",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.facebook.katana",
+      "app_id": "facebook",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.google.android.youtube",
+      "app_id": "youtube",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    }
+  ],
+  "unmapped_apps": [
+    {
+      "app_id": "telegram",
+      "name": "Telegram",
+      "reason": "The imported Lawnicons SVG exists, but an official Telegram package mapping was not confirmed in the inspected appfilter entries."
+    }
+  ]
 }
