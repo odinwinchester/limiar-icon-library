@@ -10,11 +10,11 @@
   "source": "lawnicons",
   "source_repository": "https://github.com/LawnchairLauncher/lawnicons",
   "source_file": "svgs/youtube.svg",
-  "source_revision": "develop",
+  "source_revision": "0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7",
   "license": "Apache-2.0",
   "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
   "attribution": "Lawnicons contributors",
   "modifications": "None; original SVG copied unchanged.",
   "file": "apps/youtube/lawnicons.svg",
-  "sha256": "bb7df28e6520028a79885cb32e0bae3348b8e7d43c333f70810e53f820234ea1"
+  "sha256": "e7b95cfd55e1da701cf9f146086e57cfc7aece1587d537b3803556fbf768d66e"
 }
