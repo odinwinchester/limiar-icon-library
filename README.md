@@ -2,40 +2,54 @@
 
 Catálogo independente de ícones para o launcher **Limiar**.
 
-Este repositório é separado do aplicativo e do repositório de releases. O launcher consultará o catálogo do estilo **Personalizado**. Ícones escolhidos poderão ser armazenados em cache no dispositivo e usados offline.
+Este repositório é separado do aplicativo e do repositório de releases. O launcher consulta o catálogo quando o usuário escolhe o estilo **Personalizado**. Somente os ícones selecionados são baixados; depois podem ficar em cache no dispositivo e funcionar offline.
 
 ## Organização
 
 - `catalog.json`: índice consumido pelo launcher.
-- `metadata/sources.json`: registro de origem, licença e estado de importação de cada coleção.
-- `metadata/package-mapping.json`: associação entre Package Names Android e IDs de aplicativos da biblioteca.
-- `licenses/`: textos e referências legais separados por licença e fornecedor.
-- `sources/`: cópias de origem, organizadas por coleção, quando forem necessárias para auditoria.
-- `apps/`: ícones selecionados e normalizados, organizados por aplicativo.
+- `metadata/sources.json`: origem, revisão, licença e estado de cada coleção.
+- `metadata/package-mapping.json`: associação exata entre Android Package Names e IDs dos aplicativos.
+- `licenses/`: textos legais e referências de licença.
+- `sources/`: arquivos originais de coleções, quando armazenados para auditoria.
+- `apps/`: ícones selecionados e seus metadados por aplicativo.
 
-## Regra de identificação
+## Identificação dos aplicativos
 
-O launcher não deve depender apenas do nome visível do aplicativo. A identificação principal será o Android Package Name (por exemplo, `com.zhiliaoapp.musically` para o TikTok internacional). O catálogo poderá associar vários package names ao mesmo app e vários ícones ao mesmo package name.
+A identificação principal usa o Android Package Name, não apenas o nome exibido. O catálogo pode associar vários pacotes ao mesmo aplicativo quando houver variantes oficiais confirmadas.
 
-## Regra de importação
+Mapeamentos do primeiro lote Lawnicons, verificados no `appfilter.xml` da fonte:
+
+| Aplicativo | Android package |
+|---|---|
+| TikTok | `com.zhiliaoapp.musically` |
+| WhatsApp | `com.whatsapp` |
+| Instagram | `com.instagram.android` |
+| Facebook | `com.facebook.katana` |
+| YouTube | `com.google.android.youtube` |
+| Telegram | `org.telegram.messenger` |
+
+## Primeiro lote importado
+
+Há seis SVGs originais do Lawnicons em `apps/`: TikTok, WhatsApp, Instagram, Facebook, YouTube e Telegram. Os seis arquivos foram comparados byte por byte com os SVGs correspondentes na revisão registrada em `metadata/sources.json`.
+
+Os metadados de cada ícone registram a fonte, arquivo de origem, revisão imutável, licença, atribuição, package name e SHA-256 dos bytes distribuídos. O catálogo usa esses hashes para permitir a verificação do arquivo após o download.
+
+## Regras de importação
 
 Nenhuma coleção será importada em massa sem:
+
 1. confirmar a licença dos arquivos e eventuais exceções por arquivo;
-2. preservar os avisos de copyright e atribuição;
-3. registrar a origem e a licença no catálogo;
+2. preservar avisos de copyright, atribuição e eventuais arquivos NOTICE;
+3. registrar origem, revisão e licença no catálogo e nos metadados;
 4. verificar formato, dimensões e conteúdo;
-5. calcular SHA-256 de cada arquivo publicado.
+5. calcular SHA-256 sobre os bytes exatos publicados.
 
-Os arquivos originais, quando armazenados, ficam em `sources/<colecao>/`. Os ícones aprovados para o Limiar ficam em `apps/<app-id>/`. Isso evita misturar a coleção original com os arquivos selecionados/convertidos.
-
-## Estado atual
-
-A estrutura e o registro de fontes estão sendo preparados. Ainda não há ícones de terceiros importados para distribuição. A palavra `pending` no registro significa que a coleção aguarda seleção e validação dos arquivos.
-
-## Integridade
-
-Cada ícone publicado deverá ter SHA-256 calculado sobre os bytes exatos do arquivo distribuído. O launcher confere o hash após o download, antes de aplicar ou guardar o arquivo no cache.
+Arquivos originais, quando armazenados, ficam em `sources/<colecao>/`. Ícones aprovados ficam em `apps/<app-id>/`. Isso evita misturar a coleção original com os arquivos selecionados ou convertidos.
 
 ## Marcas
 
-Licenças de ícones não concedem automaticamente direitos sobre marcas, nomes comerciais ou logotipos. Marcas e ícones oficiais serão avaliados individualmente e não serão apresentados como oficiais ou endossados pelos respectivos titulares.
+Licenças de copyright de coleções não concedem automaticamente direitos sobre marcas, nomes comerciais ou logotipos. Os ícones são redistribuídos como trabalhos da fonte identificada; a biblioteca não afirma que são oficiais nem que há endosso dos titulares das marcas.
+
+## Estado das demais coleções
+
+Fluent UI, Phosphor, Iconoir, Myna UI Icons e Arcticons permanecem pendentes de seleção e validação individual. A licença do código de um aplicativo não deve ser confundida com a licença de seus desenhos ou assets.
