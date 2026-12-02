@@ -31,13 +31,13 @@
       "app_id": "youtube",
       "source": "Lawnicons appfilter.xml",
       "status": "verified"
+    },
+    {
+      "package_name": "org.telegram.messenger",
+      "app_id": "telegram",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
     }
   ],
-  "unmapped_apps": [
-    {
-      "app_id": "telegram",
-      "name": "Telegram",
-      "reason": "The imported Lawnicons SVG exists, but an official Telegram package mapping was not confirmed in the inspected appfilter entries."
-    }
-  ]
+  "unmapped_apps": []
 }
