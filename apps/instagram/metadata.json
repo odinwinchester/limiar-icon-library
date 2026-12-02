@@ -1,0 +1,20 @@
+{
+  "app_id": "instagram",
+  "display_name": "Instagram",
+  "package_names": [
+    "com.instagram.android"
+  ],
+  "package_mapping_status": "verified_against_lawnicons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "lawnicons",
+  "source_repository": "https://github.com/LawnchairLauncher/lawnicons",
+  "source_file": "svgs/instagram.svg",
+  "source_revision": "develop",
+  "license": "Apache-2.0",
+  "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
+  "attribution": "Lawnicons contributors",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/instagram/lawnicons.svg",
+  "sha256": "b947be27c3ffe8799c9bb00d0cc87d6656bd3c9a17a76ef6d544f427bb0cdc1d"
+}
