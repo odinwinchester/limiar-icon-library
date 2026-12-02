@@ -9,6 +9,95 @@
     "mynaui",
     "arcticons"
   ],
-  "icons": [],
+  "icons": [
+    {
+      "id": "tiktok-lawnicons",
+      "app_id": "tiktok",
+      "name": "TikTok",
+      "package_names": [
+        "com.zhiliaoapp.musically"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/tiktok/lawnicons.svg",
+      "metadata": "apps/tiktok/metadata.json",
+      "sha256": "c7e98352853365b49e923365f8e28cb04d4d5bfd5b36941d4317cd03014f3c57",
+      "availability": "ready"
+    },
+    {
+      "id": "whatsapp-lawnicons",
+      "app_id": "whatsapp",
+      "name": "WhatsApp",
+      "package_names": [
+        "com.whatsapp"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/whatsapp/lawnicons.svg",
+      "metadata": "apps/whatsapp/metadata.json",
+      "sha256": "aed40500a185484254fdd451939fbc16bcc576543cc185a6d39f7262cd559932",
+      "availability": "ready"
+    },
+    {
+      "id": "instagram-lawnicons",
+      "app_id": "instagram",
+      "name": "Instagram",
+      "package_names": [
+        "com.instagram.android"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/instagram/lawnicons.svg",
+      "metadata": "apps/instagram/metadata.json",
+      "sha256": "b947be27c3ffe8799c9bb00d0cc87d6656bd3c9a17a76ef6d544f427bb0cdc1d",
+      "availability": "ready"
+    },
+    {
+      "id": "facebook-lawnicons",
+      "app_id": "facebook",
+      "name": "Facebook",
+      "package_names": [
+        "com.facebook.katana"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/facebook/lawnicons.svg",
+      "metadata": "apps/facebook/metadata.json",
+      "sha256": "PENDING",
+      "availability": "ready"
+    },
+    {
+      "id": "youtube-lawnicons",
+      "app_id": "youtube",
+      "name": "YouTube",
+      "package_names": [
+        "com.google.android.youtube"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/youtube/lawnicons.svg",
+      "metadata": "apps/youtube/metadata.json",
+      "sha256": "bb7df28e6520028a79885cb32e0bae3348b8e7d43c333f70810e53f820234ea1",
+      "availability": "ready"
+    },
+    {
+      "id": "telegram-lawnicons",
+      "app_id": "telegram",
+      "name": "Telegram",
+      "package_names": [],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/telegram/lawnicons.svg",
+      "metadata": "apps/telegram/metadata.json",
+      "sha256": "9689f1bc61becfafcd79be8d91065c3523264e61120411a71f785d64f773b4e4",
+      "availability": "asset_ready_package_mapping_pending"
+    }
+  ],
   "collections": []
 }
