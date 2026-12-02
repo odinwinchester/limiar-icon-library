@@ -97,6 +97,30 @@
       "app_id": "nubank",
       "source": "Lawnicons appfilter.xml",
       "status": "verified"
+    },
+    {
+      "package_name": "br.com.uol.ps.myaccount",
+      "app_id": "pagbank",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.picpay",
+      "app_id": "picpay",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.shopee.br",
+      "app_id": "shopee",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.taxis99",
+      "app_id": "99",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
     }
   ],
   "unmapped_apps": []

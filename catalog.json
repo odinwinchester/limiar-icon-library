@@ -249,6 +249,66 @@
       "metadata": "apps/nubank/metadata.json",
       "sha256": "59b7fe86b8335a4cdc4857c029878471394bb9806dbc756c1533b1c50e3f0d93",
       "availability": "ready"
+    },
+    {
+      "id": "pagbank-lawnicons",
+      "app_id": "pagbank",
+      "name": "PagBank",
+      "package_names": [
+        "br.com.uol.ps.myaccount"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/pagbank/lawnicons.svg",
+      "metadata": "apps/pagbank/metadata.json",
+      "sha256": "1a4de7e6d14a25f8e97a0ac41b302df80c5920bbe6aaabced425786bd558262f",
+      "availability": "ready"
+    },
+    {
+      "id": "picpay-lawnicons",
+      "app_id": "picpay",
+      "name": "PicPay",
+      "package_names": [
+        "com.picpay"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/picpay/lawnicons.svg",
+      "metadata": "apps/picpay/metadata.json",
+      "sha256": "9ad99329d322a9c867db18ed1ff07e1817b6770fdcaff7d90f6cfb186dcbfe0b",
+      "availability": "ready"
+    },
+    {
+      "id": "shopee-lawnicons",
+      "app_id": "shopee",
+      "name": "Shopee",
+      "package_names": [
+        "com.shopee.br"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/shopee/lawnicons.svg",
+      "metadata": "apps/shopee/metadata.json",
+      "sha256": "29ab2caf8c7855ee82c9cace42c22a3ee5d302c6873e0c1e964fa2ff2186db08",
+      "availability": "ready"
+    },
+    {
+      "id": "99-lawnicons",
+      "app_id": "99",
+      "name": "99",
+      "package_names": [
+        "com.taxis99"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/99/lawnicons.svg",
+      "metadata": "apps/99/metadata.json",
+      "sha256": "fd261d4c9aeee8e5b38a08eeee706f377d008acb16b9448629e39d80a0c0130f",
+      "availability": "ready"
     }
   ],
   "collections": []

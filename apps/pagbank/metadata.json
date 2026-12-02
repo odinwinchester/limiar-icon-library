@@ -1,0 +1,20 @@
+{
+  "app_id": "pagbank",
+  "display_name": "PagBank",
+  "package_names": [
+    "br.com.uol.ps.myaccount"
+  ],
+  "package_mapping_status": "verified_against_lawnicons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "lawnicons",
+  "source_repository": "https://github.com/LawnchairLauncher/lawnicons",
+  "source_file": "svgs/pagbank.svg",
+  "source_revision": "0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7",
+  "license": "Apache-2.0",
+  "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
+  "attribution": "Lawnicons contributors",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/pagbank/lawnicons.svg",
+  "sha256": "1a4de7e6d14a25f8e97a0ac41b302df80c5920bbe6aaabced425786bd558262f"
+}
