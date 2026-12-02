@@ -1,0 +1,20 @@
+{
+  "app_id": "whatsapp",
+  "display_name": "WhatsApp",
+  "package_names": [
+    "com.whatsapp"
+  ],
+  "package_mapping_status": "verified_against_lawnicons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "lawnicons",
+  "source_repository": "https://github.com/LawnchairLauncher/lawnicons",
+  "source_file": "svgs/whatsapp.svg",
+  "source_revision": "develop",
+  "license": "Apache-2.0",
+  "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
+  "attribution": "Lawnicons contributors",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/whatsapp/lawnicons.svg",
+  "sha256": "aed40500a185484254fdd451939fbc16bcc576543cc185a6d39f7262cd559932"
+}
