@@ -1,6 +1,14 @@
 {
   "catalog_version": 1,
   "library": "Limiar Icon Library",
+  "sources": [
+    "lawnicons",
+    "fluent-ui",
+    "phosphor",
+    "iconoir",
+    "mynaui",
+    "arcticons"
+  ],
   "icons": [],
   "collections": []
 }
