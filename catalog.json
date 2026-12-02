@@ -174,6 +174,81 @@
       "metadata": "apps/gov-br/metadata.json",
       "sha256": "bfc1996297108a7e2dc3973086c2898d4cf4d342d186fc2ef7573b043ed08111",
       "availability": "ready"
+    },
+    {
+      "id": "ifood-lawnicons",
+      "app_id": "ifood",
+      "name": "iFood",
+      "package_names": [
+        "br.com.brainweb.ifood"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/ifood/lawnicons.svg",
+      "metadata": "apps/ifood/metadata.json",
+      "sha256": "2088f1acc47437053e23f352eae4d9ef91ed3b538a852119bdf35070313e5cdc",
+      "availability": "ready"
+    },
+    {
+      "id": "inter-lawnicons",
+      "app_id": "inter",
+      "name": "Inter",
+      "package_names": [
+        "br.com.intermedium"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/inter/lawnicons.svg",
+      "metadata": "apps/inter/metadata.json",
+      "sha256": "e8117dc966f0b25db99050f62b4085863744d857010a8489a299f1530a3c370c",
+      "availability": "ready"
+    },
+    {
+      "id": "itau-lawnicons",
+      "app_id": "itau",
+      "name": "Itaú",
+      "package_names": [
+        "com.itau"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/itau/lawnicons.svg",
+      "metadata": "apps/itau/metadata.json",
+      "sha256": "4bd217c1d5634168de7f08388b443d2a4423b139d87b805e4b25716323a2890f",
+      "availability": "ready"
+    },
+    {
+      "id": "mercado-pago-lawnicons",
+      "app_id": "mercado-pago",
+      "name": "Mercado Pago",
+      "package_names": [
+        "com.mercadopago.wallet"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/mercado-pago/lawnicons.svg",
+      "metadata": "apps/mercado-pago/metadata.json",
+      "sha256": "3a22d222f86eadab1269943da5a825d84e153df7c4b25bcb05fef89ab5dcaba1",
+      "availability": "ready"
+    },
+    {
+      "id": "nubank-lawnicons",
+      "app_id": "nubank",
+      "name": "Nubank",
+      "package_names": [
+        "com.nu.production"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/nubank/lawnicons.svg",
+      "metadata": "apps/nubank/metadata.json",
+      "sha256": "59b7fe86b8335a4cdc4857c029878471394bb9806dbc756c1533b1c50e3f0d93",
+      "availability": "ready"
     }
   ],
   "collections": []

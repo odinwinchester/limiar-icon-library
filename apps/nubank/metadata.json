@@ -1,0 +1,20 @@
+{
+  "app_id": "nubank",
+  "display_name": "Nubank",
+  "package_names": [
+    "com.nu.production"
+  ],
+  "package_mapping_status": "verified_against_lawnicons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "lawnicons",
+  "source_repository": "https://github.com/LawnchairLauncher/lawnicons",
+  "source_file": "svgs/nubank.svg",
+  "source_revision": "0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7",
+  "license": "Apache-2.0",
+  "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
+  "attribution": "Lawnicons contributors",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/nubank/lawnicons.svg",
+  "sha256": "59b7fe86b8335a4cdc4857c029878471394bb9806dbc756c1533b1c50e3f0d93"
+}

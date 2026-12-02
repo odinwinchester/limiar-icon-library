@@ -67,6 +67,36 @@
       "app_id": "gov-br",
       "source": "Lawnicons appfilter.xml",
       "status": "verified"
+    },
+    {
+      "package_name": "br.com.brainweb.ifood",
+      "app_id": "ifood",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "br.com.intermedium",
+      "app_id": "inter",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.itau",
+      "app_id": "itau",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.mercadopago.wallet",
+      "app_id": "mercado-pago",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.nu.production",
+      "app_id": "nubank",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
     }
   ],
   "unmapped_apps": []
