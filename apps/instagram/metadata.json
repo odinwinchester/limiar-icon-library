@@ -10,7 +10,7 @@
   "source": "lawnicons",
   "source_repository": "https://github.com/LawnchairLauncher/lawnicons",
   "source_file": "svgs/instagram.svg",
-  "source_revision": "develop",
+  "source_revision": "0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7",
   "license": "Apache-2.0",
   "license_file": "licenses/Apache-2.0/LAWNICONS.txt",
   "attribution": "Lawnicons contributors",
