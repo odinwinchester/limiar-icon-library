@@ -1,33 +1,36 @@
 # Licenças e atribuições
 
-## Regra geral
-
-Nenhum ícone deve ser adicionado ao catálogo distribuível sem identificar sua origem e confirmar a licença aplicável à versão exata do arquivo.
-
-A licença do código de uma biblioteca não elimina direitos sobre marcas, logotipos ou nomes de produtos. Ícones de marcas devem ser usados de forma fiel, sem sugerir afiliação ou endosso.
+Este documento é um índice. Os textos legais e referências ficam em `licenses/`, separados por fonte. A licença aplicável deve ser lida no contexto do arquivo específico; não presumimos que todos os arquivos de uma coleção tenham necessariamente a mesma situação.
 
 ## Fontes em avaliação
 
-As fontes abaixo são candidatas para avaliação. A inclusão nesta lista **não significa** que seus arquivos já tenham sido importados ou que toda a coleção esteja liberada para redistribuição.
+| Fonte | Licença declarada | Escopo | Situação |
+|---|---|---|---|
+| Lawnicons | Apache-2.0 | Repositório e ícones, sujeito a avisos específicos | Aguardando seleção e inspeção dos assets |
+| Fluent UI System Icons | MIT | Ícones de sistema/interface | Aguardando seleção |
+| Phosphor | MIT | Ícones de interface | Aguardando seleção |
+| Iconoir | MIT | Ícones de interface | Aguardando seleção |
+| Myna UI Icons | MIT | Ícones de interface | Aguardando seleção |
+| Arcticons | CC BY-SA 4.0 para os desenhos; GPL-3.0 para o código do app | Somente os desenhos estão em consideração para importação | Aguardando seleção e atribuição |
 
-| Fonte | Uso pretendido | Verificação necessária |
-|---|---|---|
-| Arcticons | Ícones específicos de aplicativos | Confirmar licença e atribuição da versão/arquivo |
-| Lawnicons | Ícones de aplicativos | Confirmar licença e avisos exigidos |
-| Simple Icons | Marcas e serviços | Confirmar licença do projeto e direitos de marca |
-| Fluent UI System Icons | Ícones de interface | Confirmar licença e avisos |
-| Phosphor | Complementos de interface | Confirmar licença e avisos |
-| Iconoir | Complementos de interface | Confirmar licença e avisos |
+## Regras
 
-## Metadados obrigatórios por ícone
+- MIT: preservar o aviso de copyright e o texto da licença junto às cópias ou partes substanciais.
+- Apache-2.0: fornecer cópia da licença, preservar avisos aplicáveis, marcar arquivos modificados e reproduzir avisos de NOTICE quando existirem.
+- CC BY-SA 4.0: atribuir criadores, manter avisos fornecidos, indicar modificações e fornecer link/texto da licença. Material adaptado distribuído deve respeitar ShareAlike.
+- GPL-3.0: não estamos importando o código do aplicativo Arcticons nesta etapa; a licença GPL do código não deve ser confundida com a licença CC BY-SA dos desenhos.
 
-Cada entrada publicada no `catalog.json` deverá registrar:
+## Marcas e logotipos
 
-- fonte/autoria;
-- identificador ou URL de origem;
-- licença aplicável;
-- atribuição exigida, quando houver;
-- caminho do arquivo distribuído;
-- hash SHA-256.
+Uma licença de copyright de uma coleção não concede automaticamente direitos de marca. Ícones que representem marcas, produtos ou serviços serão avaliados individualmente. Não afirmar que são oficiais ou endossados.
 
-Quando a licença não estiver clara, o arquivo não será publicado até a confirmação. Não importar coleções inteiras por conveniência: selecionar apenas os ícones necessários e respeitar as condições de redistribuição.
+## Registro por arquivo
+
+Cada entrada publicada deve apontar para:
+- fonte e URL de origem;
+- autor/crédito quando disponível;
+- licença efetiva do arquivo;
+- indicação de modificações;
+- arquivo e hash SHA-256.
+
+Fontes oficiais: consulte os links registrados em `metadata/sources.json` e os textos em `licenses/`.
