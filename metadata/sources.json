@@ -10,8 +10,8 @@
       "source_revision": "0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7",
       "content_scope": "Application-specific themed icons; inspect any per-file notices before importing.",
       "import_status": "selected_assets_imported",
-      "imported_assets": 20,
-      "note": "Twenty original SVG assets imported and checked against Lawnicons commit 0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7; package mappings recorded from appfilter.xml."
+      "imported_assets": 21,
+      "note": "Twenty-one original SVG assets imported and checked against Lawnicons commit 0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7; package mappings recorded from appfilter.xml."
     },
     {
       "id": "fluent-ui",
