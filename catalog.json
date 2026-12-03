@@ -698,7 +698,7 @@
       "license": "CC-BY-SA-4.0",
       "file": "apps/uber/arcticons.svg",
       "metadata": "apps/uber/arcticons-metadata.json",
-      "sha256": "4857b00ec9835da571296c962ebc228639eda8355d7d1c59dcf16f5140e8c849",
+      "sha256": "a3af93746a26b9db2f5b2e838036383328720c87a768ca964cf426766b9856a1",
       "availability": "ready"
     },
     {
@@ -713,7 +713,7 @@
       "license": "CC-BY-SA-4.0",
       "file": "apps/waze/arcticons.svg",
       "metadata": "apps/waze/arcticons-metadata.json",
-      "sha256": "76208526971c1517575c2f5b748b785ba1b51cba1d1fa36ac0793fc5921d45d9",
+      "sha256": "972314726d587a48b61bb34e21ee488ea8e93277c11bbc9ce7458e48827184dc",
       "availability": "ready"
     },
     {
@@ -728,7 +728,7 @@
       "license": "CC-BY-SA-4.0",
       "file": "apps/whatsapp/arcticons.svg",
       "metadata": "apps/whatsapp/arcticons-metadata.json",
-      "sha256": "b34b408298e678f65d8a49a3b56a6c0ecdf3ca947c50c14dd836e08920b6b953",
+      "sha256": "72ba888ff64c4144746e63c2270aa1396317f0d879dea2c5c541dfe8231e2795",
       "availability": "ready"
     },
     {
@@ -743,7 +743,7 @@
       "license": "CC-BY-SA-4.0",
       "file": "apps/wish/arcticons.svg",
       "metadata": "apps/wish/arcticons-metadata.json",
-      "sha256": "ef485eddbd8bcff6e289095d5036c53bd794a13d9da5796d393fa821829f74a7",
+      "sha256": "48cf35af4d68eaeb0204725b275b2d41409a5d784c71c4270fac325e15d1e52b",
       "availability": "ready"
     },
     {
@@ -758,7 +758,7 @@
       "license": "CC-BY-SA-4.0",
       "file": "apps/youtube/arcticons.svg",
       "metadata": "apps/youtube/arcticons-metadata.json",
-      "sha256": "3b1fa805b4d90614cfd5b8bdc6e66b4ef6d1988069d16234843e084ddfd21e2f",
+      "sha256": "1d332bd739fee497a681c6892bc9b4344fce643b814160fc7716fbc60fde0c1c",
       "availability": "ready"
     }
   ],
