@@ -1,0 +1,21 @@
+{
+  "app_id": "snapchat",
+  "display_name": "Snapchat",
+  "package_names": [
+    "com.snapchat.android"
+  ],
+  "package_mapping_status": "verified_against_arcticons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "arcticons",
+  "source_repository": "https://github.com/Arcticons-Team/Arcticons",
+  "source_file": "icons/white/snapchat.svg",
+  "source_revision": "59b2dd8bb5a4c1338466fb11bffc25b41f4d9992",
+  "license": "CC-BY-SA-4.0",
+  "license_file": "licenses/CC-BY-SA-4.0/ARCTICONS-ICONS-LICENSE-URL.txt",
+  "attribution": "Arcticons contributors; individual creator not identified in upstream SVG metadata",
+  "attribution_source": "https://github.com/Arcticons-Team/Arcticons/blob/59b2dd8bb5a4c1338466fb11bffc25b41f4d9992/icons/white/snapchat.svg",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/snapchat/arcticons.svg",
+  "sha256": "000c784c5a8ecebfac27354bbcfb57006c240abc82ca995d3d35f24e359a6c4f"
+}
