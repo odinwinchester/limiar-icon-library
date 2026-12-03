@@ -1,0 +1,21 @@
+{
+  "app_id": "google-maps",
+  "display_name": "Google Maps",
+  "package_names": [
+    "com.google.android.apps.maps"
+  ],
+  "package_mapping_status": "verified_against_arcticons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "arcticons",
+  "source_repository": "https://github.com/Arcticons-Team/Arcticons",
+  "source_file": "icons/white/google_maps.svg",
+  "source_revision": "59b2dd8bb5a4c1338466fb11bffc25b41f4d9992",
+  "license": "CC-BY-SA-4.0",
+  "license_file": "licenses/CC-BY-SA-4.0/ARCTICONS-ICONS-LICENSE-URL.txt",
+  "attribution": "Arcticons contributors; individual creator not identified in upstream SVG metadata",
+  "attribution_source": "https://github.com/Arcticons-Team/Arcticons/blob/59b2dd8bb5a4c1338466fb11bffc25b41f4d9992/icons/white/google_maps.svg",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/google-maps/arcticons.svg",
+  "sha256": "f984ef1705cc762e056a14d8ce735ad27ec11a2c388de3c8a309550b80e02a33"
+}
