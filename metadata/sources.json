@@ -20,19 +20,22 @@
       "license": "MIT",
       "license_file": "licenses/MIT/FLUENT-UI.txt",
       "content_scope": "General interface/system icons.",
-      "import_status": "license_verified_pending_selection",
+      "import_status": "excluded_scope",
       "source_revision": "a3de63245b4fa49c30e20d9838593a105affe774",
       "imported_assets": 0,
-      "note": "MIT license verified against microsoft/fluentui-system-icons/LICENSE. Main branch pinned to commit a3de63245b4fa49c30e20d9838593a105affe774 (2026-11-22). Collection is general UI/system artwork, not app-brand logos. Candidate UI icons identified; assets will be imported selectively after visual and file-level checks."
+      "note": "License MIT verified and source pinned to a3de63245b4fa49c30e20d9838593a105affe774. Reviewed collection: general UI/system glyphs, not application-brand icon coverage. Excluded from import; zero assets imported. Research retained for traceability."
     },
     {
       "id": "phosphor",
       "name": "Phosphor Icons",
-      "repository": "https://github.com/phosphor-icons/homepage",
+      "repository": "https://github.com/phosphor-icons/core",
       "license": "MIT",
       "license_file": "licenses/MIT/PHOSPHOR.txt",
       "content_scope": "General interface icons.",
-      "import_status": "pending"
+      "import_status": "excluded_scope",
+      "source_revision": "2b75f3ad12b420c9504ef05df8d2564a28f8500e",
+      "imported_assets": 0,
+      "note": "MIT license verified in upstream LICENSE. Core repository provides a broad general-purpose SVG icon catalog for interface use, not an application-brand icon set suitable for the current library scope. Excluded from import; zero assets imported."
     },
     {
       "id": "iconoir",
@@ -41,7 +44,10 @@
       "license": "MIT",
       "license_file": "licenses/MIT/ICONOIR.txt",
       "content_scope": "General interface icons.",
-      "import_status": "pending"
+      "import_status": "excluded_scope",
+      "source_revision": "39834e3f193bc0cca2c36bebb6a650471977433d",
+      "imported_assets": 0,
+      "note": "MIT license verified in upstream LICENSE. Official README describes a general-purpose library of interface SVG icons; it does not provide the app-brand/package-name coverage prioritized by Limiar. Excluded from import; zero assets imported."
     },
     {
       "id": "mynaui",
@@ -50,7 +56,10 @@
       "license": "MIT",
       "license_file": "licenses/MIT/MYNAUI.txt",
       "content_scope": "General interface icons.",
-      "import_status": "pending"
+      "import_status": "excluded_scope",
+      "source_revision": "db4c1b94f9d76adb835bc1ca4626c94fa5d41ad7",
+      "imported_assets": 0,
+      "note": "MIT license verified in upstream LICENSE. Official README describes a general-purpose UI icon library and component package, not an app-brand icon catalog. Excluded from import; zero assets imported."
     },
     {
       "id": "arcticons",
@@ -59,7 +68,21 @@
       "license": "CC-BY-SA-4.0",
       "license_file": "licenses/CC-BY-SA-4.0/ARCTICONS-ICONS-LICENSE-URL.txt",
       "content_scope": "Icon artwork is CC BY-SA 4.0. Project source code is GPL-3.0 and is not being imported.",
-      "import_status": "pending"
+      "import_status": "candidate_app_icons_pending_asset_license_validation",
+      "source_revision": "59b2dd8bb5a4c1338466fb11bffc25b41f4d9992",
+      "imported_assets": 0,
+      "note": "Official Android icon pack with more than 15,000 application icons, directly relevant to the library. The project code is GPL-3.0; artwork is tracked separately as CC BY-SA 4.0 per the project's artwork licensing information. Before importing, validate the artwork license and attribution at the individual asset/source level, package-name mapping, and share-alike implications. No assets imported yet."
+    },
+    {
+      "id": "simple-icons",
+      "name": "Simple Icons",
+      "repository": "https://github.com/simple-icons/simple-icons",
+      "source_revision": "94f1d4f0b5290f62551268b1283b5a120c135763",
+      "license": "CC0-1.0 (repository); individual icon licenses may differ",
+      "content_scope": "Brand logos, including application and service brands; selective import only.",
+      "import_status": "candidate_app_brand_icons_pending_individual_license_checks",
+      "imported_assets": 0,
+      "note": "Official repository README describes 3,400+ SVG brand icons. Repository metadata reports CC0-1.0, but the official disclaimer explicitly warns that individual icons may have separate licenses and that absence of license data does not imply CC0. Candidate source for app brands; import only selected assets after checking each icon's license, source URL, trademark guidance, and package mapping."
     }
   ]
 }
