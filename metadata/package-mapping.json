@@ -127,6 +127,102 @@
       "app_id": "discord",
       "source": "Lawnicons appfilter.xml",
       "status": "verified"
+    },
+    {
+      "package_name": "com.amazon.mShop.android.shopping",
+      "app_id": "amazon",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.facebook.orca",
+      "app_id": "messenger",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.android.chrome",
+      "app_id": "chrome",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.google.android.gm",
+      "app_id": "gmail",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.google.android.apps.maps",
+      "app_id": "google-maps",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.linkedin.android",
+      "app_id": "linkedin",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.netflix.mediaclient",
+      "app_id": "netflix",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.paypal.android.p2pmobile",
+      "app_id": "paypal",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.pinterest",
+      "app_id": "pinterest",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.reddit.frontpage",
+      "app_id": "reddit",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.spotify.music",
+      "app_id": "spotify",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.snapchat.android",
+      "app_id": "snapchat",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.twitter.android",
+      "app_id": "twitter",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.ubercab",
+      "app_id": "uber",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.waze",
+      "app_id": "waze",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
+    },
+    {
+      "package_name": "com.contextlogic.wish",
+      "app_id": "wish",
+      "source": "Arcticons appfilter.xml",
+      "status": "verified"
     }
   ],
   "unmapped_apps": []
