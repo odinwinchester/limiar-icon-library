@@ -7,7 +7,8 @@
     "phosphor",
     "iconoir",
     "mynaui",
-    "arcticons"
+    "arcticons",
+    "simple-icons"
   ],
   "icons": [
     {
@@ -323,6 +324,441 @@
       "file": "apps/discord/lawnicons.svg",
       "metadata": "apps/discord/metadata.json",
       "sha256": "68b71b8ef29c29ce99a2e1f52ac8d87e5e1e728ce347353c61cb4d93d5bd8678",
+      "availability": "ready"
+    },
+    {
+      "id": "amazon-arcticons",
+      "app_id": "amazon",
+      "name": "Amazon Shopping",
+      "package_names": [
+        "com.amazon.mShop.android.shopping"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/amazon/arcticons.svg",
+      "metadata": "apps/amazon/arcticons-metadata.json",
+      "sha256": "ac8f6347a7631de947ea3e74dbaf2fdb9f2100b9c9d48a77f90428d9275d1462",
+      "availability": "ready"
+    },
+    {
+      "id": "telegram-arcticons",
+      "app_id": "telegram",
+      "name": "Telegram",
+      "package_names": [
+        "org.telegram.messenger"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/telegram/arcticons.svg",
+      "metadata": "apps/telegram/arcticons-metadata.json",
+      "sha256": "f56c8b57be8a8bb0f51e6fc6874f3c046bfda908539e1a7485228c9560119d76",
+      "availability": "ready"
+    },
+    {
+      "id": "banco-do-brasil-arcticons",
+      "app_id": "banco-do-brasil",
+      "name": "Banco do Brasil",
+      "package_names": [
+        "br.com.bb.android"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/banco-do-brasil/arcticons.svg",
+      "metadata": "apps/banco-do-brasil/arcticons-metadata.json",
+      "sha256": "50e991ddafa23d6924b1ce963b88bd398f975f317f5632e8820bb59ca2509643",
+      "availability": "ready"
+    },
+    {
+      "id": "discord-arcticons",
+      "app_id": "discord",
+      "name": "Discord",
+      "package_names": [
+        "com.discord"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/discord/arcticons.svg",
+      "metadata": "apps/discord/arcticons-metadata.json",
+      "sha256": "2649ea223e1a2619acb8310dfca124e8ae862f29c685c0c6e3e281518e1ffd41",
+      "availability": "ready"
+    },
+    {
+      "id": "facebook-arcticons",
+      "app_id": "facebook",
+      "name": "Facebook",
+      "package_names": [
+        "com.facebook.katana"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/facebook/arcticons.svg",
+      "metadata": "apps/facebook/arcticons-metadata.json",
+      "sha256": "b2fb77f5df523b1da01459ad0d26869c1d3eca3db65a3f61dd043d74e4eccdd2",
+      "availability": "ready"
+    },
+    {
+      "id": "messenger-arcticons",
+      "app_id": "messenger",
+      "name": "Messenger",
+      "package_names": [
+        "com.facebook.orca"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/messenger/arcticons.svg",
+      "metadata": "apps/messenger/arcticons-metadata.json",
+      "sha256": "f9c367d3aaceb580f5d25d8b3f3881bfcad9ca865fcac36ee59e8c5fb1411391",
+      "availability": "ready"
+    },
+    {
+      "id": "chrome-arcticons",
+      "app_id": "chrome",
+      "name": "Google Chrome",
+      "package_names": [
+        "com.android.chrome"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/chrome/arcticons.svg",
+      "metadata": "apps/chrome/arcticons-metadata.json",
+      "sha256": "6b35f5342c2e7828ddadc37a89ab4aea952bd0e5d610833b1ceaf2361de33865",
+      "availability": "ready"
+    },
+    {
+      "id": "gmail-arcticons",
+      "app_id": "gmail",
+      "name": "Gmail",
+      "package_names": [
+        "com.google.android.gm"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/gmail/arcticons.svg",
+      "metadata": "apps/gmail/arcticons-metadata.json",
+      "sha256": "9275dfeb28b641cb891488e6106b9c54d461a22319f2878ac167cd9a96f80423",
+      "availability": "ready"
+    },
+    {
+      "id": "google-maps-arcticons",
+      "app_id": "google-maps",
+      "name": "Google Maps",
+      "package_names": [
+        "com.google.android.apps.maps"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/google-maps/arcticons.svg",
+      "metadata": "apps/google-maps/arcticons-metadata.json",
+      "sha256": "f984ef1705cc762e056a14d8ce735ad27ec11a2c388de3c8a309550b80e02a33",
+      "availability": "ready"
+    },
+    {
+      "id": "instagram-arcticons",
+      "app_id": "instagram",
+      "name": "Instagram",
+      "package_names": [
+        "com.instagram.android"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/instagram/arcticons.svg",
+      "metadata": "apps/instagram/arcticons-metadata.json",
+      "sha256": "2744b0508509419939dddeb2440d8245490b854292a71d2754fdb93089963bec",
+      "availability": "ready"
+    },
+    {
+      "id": "inter-arcticons",
+      "app_id": "inter",
+      "name": "Inter",
+      "package_names": [
+        "br.com.intermedium"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/inter/arcticons.svg",
+      "metadata": "apps/inter/arcticons-metadata.json",
+      "sha256": "e46e65d1be3aac4a9291d3f070225688b39f8bd9d7369e83d0c73c653a8b9372",
+      "availability": "ready"
+    },
+    {
+      "id": "itau-arcticons",
+      "app_id": "itau",
+      "name": "Itaú",
+      "package_names": [
+        "com.itau"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/itau/arcticons.svg",
+      "metadata": "apps/itau/arcticons-metadata.json",
+      "sha256": "ddfd5201186bece2e27bd2c93cdcb1e7194bc06910e7bec1a66dfb16d2858895",
+      "availability": "ready"
+    },
+    {
+      "id": "linkedin-arcticons",
+      "app_id": "linkedin",
+      "name": "LinkedIn",
+      "package_names": [
+        "com.linkedin.android"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/linkedin/arcticons.svg",
+      "metadata": "apps/linkedin/arcticons-metadata.json",
+      "sha256": "5ad88b207139eb0f436caf107fdcabe0a0995fd510905abd7baa9c3122f0b050",
+      "availability": "ready"
+    },
+    {
+      "id": "mercado-pago-arcticons",
+      "app_id": "mercado-pago",
+      "name": "Mercado Pago",
+      "package_names": [
+        "com.mercadopago.wallet"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/mercado-pago/arcticons.svg",
+      "metadata": "apps/mercado-pago/arcticons-metadata.json",
+      "sha256": "b022b6d8e49962a1722d10b8d2789f93a221f8a81a73a2f20156277d1fcf973e",
+      "availability": "ready"
+    },
+    {
+      "id": "netflix-arcticons",
+      "app_id": "netflix",
+      "name": "Netflix",
+      "package_names": [
+        "com.netflix.mediaclient"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/netflix/arcticons.svg",
+      "metadata": "apps/netflix/arcticons-metadata.json",
+      "sha256": "c30c03c7abb1538ee894465f881afbe3f972e0231d817671f7e4ba3c865071a9",
+      "availability": "ready"
+    },
+    {
+      "id": "nubank-arcticons",
+      "app_id": "nubank",
+      "name": "Nubank",
+      "package_names": [
+        "com.nu.production"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/nubank/arcticons.svg",
+      "metadata": "apps/nubank/arcticons-metadata.json",
+      "sha256": "6521c2849505b52e952df11a4770e18bf96b381468e813cea92a3c8846204e8d",
+      "availability": "ready"
+    },
+    {
+      "id": "paypal-arcticons",
+      "app_id": "paypal",
+      "name": "PayPal",
+      "package_names": [
+        "com.paypal.android.p2pmobile"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/paypal/arcticons.svg",
+      "metadata": "apps/paypal/arcticons-metadata.json",
+      "sha256": "fa3fff0b4322cbb8bbe6af171514a01926799897bde083ab2e593f342cbf2a0b",
+      "availability": "ready"
+    },
+    {
+      "id": "pinterest-arcticons",
+      "app_id": "pinterest",
+      "name": "Pinterest",
+      "package_names": [
+        "com.pinterest"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/pinterest/arcticons.svg",
+      "metadata": "apps/pinterest/arcticons-metadata.json",
+      "sha256": "34343e1e17be41d19935b48b3d544be28de438747d87f38dec563f83e90e8324",
+      "availability": "ready"
+    },
+    {
+      "id": "reddit-arcticons",
+      "app_id": "reddit",
+      "name": "Reddit",
+      "package_names": [
+        "com.reddit.frontpage"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/reddit/arcticons.svg",
+      "metadata": "apps/reddit/arcticons-metadata.json",
+      "sha256": "9773597d0151be523b1c70a307e8360f4ce44af60e3c7ca6c4b336b9417eb679",
+      "availability": "ready"
+    },
+    {
+      "id": "spotify-arcticons",
+      "app_id": "spotify",
+      "name": "Spotify",
+      "package_names": [
+        "com.spotify.music"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/spotify/arcticons.svg",
+      "metadata": "apps/spotify/arcticons-metadata.json",
+      "sha256": "cf49124773d2308334a3b6eede787865af06b375b1be875946dcaaefa31ba1e7",
+      "availability": "ready"
+    },
+    {
+      "id": "shopee-arcticons",
+      "app_id": "shopee",
+      "name": "Shopee",
+      "package_names": [
+        "com.shopee.br"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/shopee/arcticons.svg",
+      "metadata": "apps/shopee/arcticons-metadata.json",
+      "sha256": "3e468f0975ba38f7ad9ff9be3d2d10898ad6d0b7f2341a405d0bb430e25f9b67",
+      "availability": "ready"
+    },
+    {
+      "id": "snapchat-arcticons",
+      "app_id": "snapchat",
+      "name": "Snapchat",
+      "package_names": [
+        "com.snapchat.android"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/snapchat/arcticons.svg",
+      "metadata": "apps/snapchat/arcticons-metadata.json",
+      "sha256": "000c784c5a8ecebfac27354bbcfb57006c240abc82ca995d3d35f24e359a6c4f",
+      "availability": "ready"
+    },
+    {
+      "id": "tiktok-arcticons",
+      "app_id": "tiktok",
+      "name": "TikTok",
+      "package_names": [
+        "com.zhiliaoapp.musically"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/tiktok/arcticons.svg",
+      "metadata": "apps/tiktok/arcticons-metadata.json",
+      "sha256": "5a8aa058a2a8a128508828cfa58da5ea5501fc05056ffa96b7446f4824d94acf",
+      "availability": "ready"
+    },
+    {
+      "id": "twitter-arcticons",
+      "app_id": "twitter",
+      "name": "X",
+      "package_names": [
+        "com.twitter.android"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/twitter/arcticons.svg",
+      "metadata": "apps/twitter/arcticons-metadata.json",
+      "sha256": "7f96714f2d769197db4b1f8da7466a08329f276bf92a1a02c4974c0a79c69716",
+      "availability": "ready"
+    },
+    {
+      "id": "uber-arcticons",
+      "app_id": "uber",
+      "name": "Uber",
+      "package_names": [
+        "com.ubercab"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/uber/arcticons.svg",
+      "metadata": "apps/uber/arcticons-metadata.json",
+      "sha256": "4857b00ec9835da571296c962ebc228639eda8355d7d1c59dcf16f5140e8c849",
+      "availability": "ready"
+    },
+    {
+      "id": "waze-arcticons",
+      "app_id": "waze",
+      "name": "Waze",
+      "package_names": [
+        "com.waze"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/waze/arcticons.svg",
+      "metadata": "apps/waze/arcticons-metadata.json",
+      "sha256": "76208526971c1517575c2f5b748b785ba1b51cba1d1fa36ac0793fc5921d45d9",
+      "availability": "ready"
+    },
+    {
+      "id": "whatsapp-arcticons",
+      "app_id": "whatsapp",
+      "name": "WhatsApp",
+      "package_names": [
+        "com.whatsapp"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/whatsapp/arcticons.svg",
+      "metadata": "apps/whatsapp/arcticons-metadata.json",
+      "sha256": "b34b408298e678f65d8a49a3b56a6c0ecdf3ca947c50c14dd836e08920b6b953",
+      "availability": "ready"
+    },
+    {
+      "id": "wish-arcticons",
+      "app_id": "wish",
+      "name": "Wish",
+      "package_names": [
+        "com.contextlogic.wish"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/wish/arcticons.svg",
+      "metadata": "apps/wish/arcticons-metadata.json",
+      "sha256": "ef485eddbd8bcff6e289095d5036c53bd794a13d9da5796d393fa821829f74a7",
+      "availability": "ready"
+    },
+    {
+      "id": "youtube-arcticons",
+      "app_id": "youtube",
+      "name": "YouTube",
+      "package_names": [
+        "com.google.android.youtube"
+      ],
+      "style": "monochrome_outline",
+      "source": "arcticons",
+      "license": "CC-BY-SA-4.0",
+      "file": "apps/youtube/arcticons.svg",
+      "metadata": "apps/youtube/arcticons-metadata.json",
+      "sha256": "3b1fa805b4d90614cfd5b8bdc6e66b4ef6d1988069d16234843e084ddfd21e2f",
       "availability": "ready"
     }
   ],
