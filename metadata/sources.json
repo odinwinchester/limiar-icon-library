@@ -20,7 +20,10 @@
       "license": "MIT",
       "license_file": "licenses/MIT/FLUENT-UI.txt",
       "content_scope": "General interface/system icons.",
-      "import_status": "pending"
+      "import_status": "license_verified_pending_selection",
+      "source_revision": "a3de63245b4fa49c30e20d9838593a105affe774",
+      "imported_assets": 0,
+      "note": "MIT license verified against microsoft/fluentui-system-icons/LICENSE. Main branch pinned to commit a3de63245b4fa49c30e20d9838593a105affe774 (2026-11-22). Collection is general UI/system artwork, not app-brand logos. Candidate UI icons identified; assets will be imported selectively after visual and file-level checks."
     },
     {
       "id": "phosphor",
