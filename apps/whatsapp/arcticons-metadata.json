@@ -1,0 +1,21 @@
+{
+  "app_id": "whatsapp",
+  "display_name": "WhatsApp",
+  "package_names": [
+    "com.whatsapp"
+  ],
+  "package_mapping_status": "verified_against_arcticons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "arcticons",
+  "source_repository": "https://github.com/Arcticons-Team/Arcticons",
+  "source_file": "icons/white/whatsapp.svg",
+  "source_revision": "59b2dd8bb5a4c1338466fb11bffc25b41f4d9992",
+  "license": "CC-BY-SA-4.0",
+  "license_file": "licenses/CC-BY-SA-4.0/ARCTICONS-ICONS-LICENSE-URL.txt",
+  "attribution": "Arcticons contributors; individual creator not identified in upstream SVG metadata",
+  "attribution_source": "https://github.com/Arcticons-Team/Arcticons/blob/59b2dd8bb5a4c1338466fb11bffc25b41f4d9992/icons/white/whatsapp.svg",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/whatsapp/arcticons.svg",
+  "sha256": "b34b408298e678f65d8a49a3b56a6c0ecdf3ca947c50c14dd836e08920b6b953"
+}
