@@ -66,6 +66,20 @@ Licenças de copyright de coleções não concedem automaticamente direitos sobr
 
 ## Estado das demais coleções
 
-Fluent UI System Icons: licença MIT conferida e revisão fixada em `a3de63245b4fa49c30e20d9838593a105affe774`. A coleção contém ícones gerais de interface/sistema, não logos de marcas de aplicativos. A seleção está em andamento; nenhum asset Fluent UI foi importado ainda. Candidatos para avaliação: apps/pastas, grade, início, configurações, busca, fixar/desafixar, editar, excluir, wallpaper/imagem, navegação e ações.
+A seleção prioriza coleções com ícones de aplicativos e marcas, não bibliotecas genéricas de interface.
 
-Phosphor, Iconoir, Myna UI Icons e Arcticons permanecem pendentes de seleção e validação individual. A licença do código de um aplicativo não deve ser confundida com a licença de seus desenhos ou assets.
+| Coleção | Resultado da avaliação | Assets importados |
+|---|---|---:|
+| Lawnicons | Selecionada; 21 SVGs importados e mapeados | 21 |
+| Fluent UI System Icons | Excluída por escopo: ícones genéricos de interface/sistema; licença MIT e revisão registradas | 0 |
+| Phosphor Icons | Excluída por escopo: catálogo geral de ícones de interface; licença MIT e revisão registradas | 0 |
+| Iconoir | Excluída por escopo: biblioteca geral de ícones de interface; licença MIT e revisão registradas | 0 |
+| Myna UI Icons | Excluída por escopo: biblioteca geral de ícones de interface; licença MIT e revisão registradas | 0 |
+| Arcticons | Candidata prioritária: pacote Android com mais de 15 mil ícones de aplicativos; validar licença da arte, atribuição e package names antes de importar | 0 |
+| Simple Icons | Candidata prioritária: logos de marcas e serviços; verificar licença individual de cada ícone antes de importar | 0 |
+
+As revisões imutáveis e os detalhes de licença estão em `metadata/sources.json`. A licença MIT de Phosphor, Iconoir e Myna foi conferida nos respectivos repositórios oficiais. A pesquisa dessas coleções foi encerrada sem importar assets, pois não atendem ao foco atual.
+
+**Atenção às licenças:** o repositório Simple Icons é CC0-1.0, mas seu próprio aviso legal esclarece que ícones individuais podem ter licenças diferentes. Portanto, não presumimos que todos os logos sejam CC0. Em Arcticons, a licença do código do aplicativo Android não deve ser confundida com a licença dos desenhos; a arte deve ser validada separadamente e as obrigações de CC BY-SA 4.0 precisam ser preservadas.
+
+Nenhuma coleção é importada em massa. Para Arcticons e Simple Icons, a próxima etapa é selecionar aplicativos relevantes, confirmar cada asset e sua licença, conferir package names oficiais e só então importar os arquivos aprovados.
