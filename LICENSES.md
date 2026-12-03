@@ -18,7 +18,7 @@ Total atual: **50 SVGs**, sendo **21 Lawnicons** e **29 Arcticons**, distribuíd
 
 ## Lawnicons — 21 ícones importados
 
-Foram importados sem alteração os SVGs de 99, Amazon? No: 99, TikTok, WhatsApp, Instagram, Facebook, YouTube, Telegram, Banco do Brasil, Bradesco, C6 Bank, CAIXA Tem, gov.br, iFood, Inter, Itaú, Mercado Pago, Nubank, PagBank, PicPay, Shopee e Discord.
+Foram importados sem alteração os SVGs de 99, TikTok, WhatsApp, Instagram, Facebook, YouTube, Telegram, Banco do Brasil, Bradesco, C6 Bank, CAIXA Tem, gov.br, iFood, Inter, Itaú, Mercado Pago, Nubank, PagBank, PicPay, Shopee e Discord.
 
 A revisão upstream registrada é:
 
