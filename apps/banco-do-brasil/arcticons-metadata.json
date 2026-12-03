@@ -1,0 +1,21 @@
+{
+  "app_id": "banco-do-brasil",
+  "display_name": "Banco do Brasil",
+  "package_names": [
+    "br.com.bb.android"
+  ],
+  "package_mapping_status": "verified_against_arcticons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "arcticons",
+  "source_repository": "https://github.com/Arcticons-Team/Arcticons",
+  "source_file": "icons/white/bb.svg",
+  "source_revision": "59b2dd8bb5a4c1338466fb11bffc25b41f4d9992",
+  "license": "CC-BY-SA-4.0",
+  "license_file": "licenses/CC-BY-SA-4.0/ARCTICONS-ICONS-LICENSE-URL.txt",
+  "attribution": "Arcticons contributors; individual creator not identified in upstream SVG metadata",
+  "attribution_source": "https://github.com/Arcticons-Team/Arcticons/blob/59b2dd8bb5a4c1338466fb11bffc25b41f4d9992/icons/white/bb.svg",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/banco-do-brasil/arcticons.svg",
+  "sha256": "50e991ddafa23d6924b1ce963b88bd398f975f317f5632e8820bb59ca2509643"
+}
