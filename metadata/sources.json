@@ -70,8 +70,8 @@
       "content_scope": "Icon artwork is CC BY-SA 4.0. Project source code is GPL-3.0 and is not being imported.",
       "import_status": "selected_assets_imported",
       "source_revision": "59b2dd8bb5a4c1338466fb11bffc25b41f4d9992",
-      "imported_assets": 28,
-      "note": "Twenty-eight original white-stroke SVG app icons imported unchanged from the pinned revision. Exact Android package names were verified against app/src/main/res/xml/appfilter.xml. Artwork license is CC BY-SA 4.0; app source code is GPL-3.0 and was not imported. Individual creator names were not present in the upstream SVG metadata; attribution points to the source repository/file and revision."
+      "imported_assets": 29,
+      "note": "Twenty-nine original white-stroke SVG app icons imported unchanged from the pinned revision. Exact Android package names were verified against app/src/main/res/xml/appfilter.xml. Artwork license is CC BY-SA 4.0; app source code is GPL-3.0 and was not imported. Individual creator names were not present in the upstream SVG metadata; attribution points to the source repository/file and revision."
     },
     {
       "id": "simple-icons",
