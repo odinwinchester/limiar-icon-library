@@ -1,0 +1,21 @@
+{
+  "app_id": "linkedin",
+  "display_name": "LinkedIn",
+  "package_names": [
+    "com.linkedin.android"
+  ],
+  "package_mapping_status": "verified_against_arcticons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "arcticons",
+  "source_repository": "https://github.com/Arcticons-Team/Arcticons",
+  "source_file": "icons/white/linkedin.svg",
+  "source_revision": "59b2dd8bb5a4c1338466fb11bffc25b41f4d9992",
+  "license": "CC-BY-SA-4.0",
+  "license_file": "licenses/CC-BY-SA-4.0/ARCTICONS-ICONS-LICENSE-URL.txt",
+  "attribution": "Arcticons contributors; individual creator not identified in upstream SVG metadata",
+  "attribution_source": "https://github.com/Arcticons-Team/Arcticons/blob/59b2dd8bb5a4c1338466fb11bffc25b41f4d9992/icons/white/linkedin.svg",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/linkedin/arcticons.svg",
+  "sha256": "5ad88b207139eb0f436caf107fdcabe0a0995fd510905abd7baa9c3122f0b050"
+}
