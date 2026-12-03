@@ -1,0 +1,21 @@
+{
+  "app_id": "chrome",
+  "display_name": "Google Chrome",
+  "package_names": [
+    "com.android.chrome"
+  ],
+  "package_mapping_status": "verified_against_arcticons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "arcticons",
+  "source_repository": "https://github.com/Arcticons-Team/Arcticons",
+  "source_file": "icons/white/google_chrome.svg",
+  "source_revision": "59b2dd8bb5a4c1338466fb11bffc25b41f4d9992",
+  "license": "CC-BY-SA-4.0",
+  "license_file": "licenses/CC-BY-SA-4.0/ARCTICONS-ICONS-LICENSE-URL.txt",
+  "attribution": "Arcticons contributors; individual creator not identified in upstream SVG metadata",
+  "attribution_source": "https://github.com/Arcticons-Team/Arcticons/blob/59b2dd8bb5a4c1338466fb11bffc25b41f4d9992/icons/white/google_chrome.svg",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/chrome/arcticons.svg",
+  "sha256": "6b35f5342c2e7828ddadc37a89ab4aea952bd0e5d610833b1ceaf2361de33865"
+}
