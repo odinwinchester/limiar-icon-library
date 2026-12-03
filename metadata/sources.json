@@ -68,10 +68,10 @@
       "license": "CC-BY-SA-4.0",
       "license_file": "licenses/CC-BY-SA-4.0/ARCTICONS-ICONS-LICENSE-URL.txt",
       "content_scope": "Icon artwork is CC BY-SA 4.0. Project source code is GPL-3.0 and is not being imported.",
-      "import_status": "candidate_app_icons_pending_asset_license_validation",
+      "import_status": "selected_assets_imported",
       "source_revision": "59b2dd8bb5a4c1338466fb11bffc25b41f4d9992",
-      "imported_assets": 0,
-      "note": "Official Android icon pack with more than 15,000 application icons, directly relevant to the library. The project code is GPL-3.0; artwork is tracked separately as CC BY-SA 4.0 per the project's artwork licensing information. Before importing, validate the artwork license and attribution at the individual asset/source level, package-name mapping, and share-alike implications. No assets imported yet."
+      "imported_assets": 28,
+      "note": "Twenty-eight original white-stroke SVG app icons imported unchanged from the pinned revision. Exact Android package names were verified against app/src/main/res/xml/appfilter.xml. Artwork license is CC BY-SA 4.0; app source code is GPL-3.0 and was not imported. Individual creator names were not present in the upstream SVG metadata; attribution points to the source repository/file and revision."
     },
     {
       "id": "simple-icons",
@@ -80,9 +80,9 @@
       "source_revision": "94f1d4f0b5290f62551268b1283b5a120c135763",
       "license": "CC0-1.0 (repository); individual icon licenses may differ",
       "content_scope": "Brand logos, including application and service brands; selective import only.",
-      "import_status": "candidate_app_brand_icons_pending_individual_license_checks",
+      "import_status": "reviewed_no_assets_imported_license_unconfirmed",
       "imported_assets": 0,
-      "note": "Official repository README describes 3,400+ SVG brand icons. Repository metadata reports CC0-1.0, but the official disclaimer explicitly warns that individual icons may have separate licenses and that absence of license data does not imply CC0. Candidate source for app brands; import only selected assets after checking each icon's license, source URL, trademark guidance, and package mapping."
+      "note": "Reviewed the official brand catalog and disclaimer. The repository is CC0, but the disclaimer states individual icons may have separate licenses. The selected popular app/brand entries had no explicit individual license field, so none were imported; no blanket CC0 assumption was made."
     }
   ]
 }
