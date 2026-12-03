@@ -1,0 +1,21 @@
+{
+  "app_id": "amazon",
+  "display_name": "Amazon Shopping",
+  "package_names": [
+    "com.amazon.mShop.android.shopping"
+  ],
+  "package_mapping_status": "verified_against_arcticons_appfilter",
+  "icon_style": "monochrome_outline",
+  "format": "svg",
+  "source": "arcticons",
+  "source_repository": "https://github.com/Arcticons-Team/Arcticons",
+  "source_file": "icons/white/amazon_shopping.svg",
+  "source_revision": "59b2dd8bb5a4c1338466fb11bffc25b41f4d9992",
+  "license": "CC-BY-SA-4.0",
+  "license_file": "licenses/CC-BY-SA-4.0/ARCTICONS-ICONS-LICENSE-URL.txt",
+  "attribution": "Arcticons contributors; individual creator not identified in upstream SVG metadata",
+  "attribution_source": "https://github.com/Arcticons-Team/Arcticons/blob/59b2dd8bb5a4c1338466fb11bffc25b41f4d9992/icons/white/amazon_shopping.svg",
+  "modifications": "None; original SVG copied unchanged.",
+  "file": "apps/amazon/arcticons.svg",
+  "sha256": "ac8f6347a7631de947ea3e74dbaf2fdb9f2100b9c9d48a77f90428d9275d1462"
+}
