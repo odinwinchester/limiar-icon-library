@@ -44,7 +44,7 @@ Mapeamentos do primeiro lote Lawnicons, verificados no `appfilter.xml` da fonte:
 
 ## Ícones importados
 
-Há vinte e um SVGs originais do Lawnicons em `apps/`: TikTok, WhatsApp, Instagram, Facebook, YouTube, Telegram, Discord e 14 aplicativos brasileiros (Banco do Brasil, Bradesco, C6 Bank, CAIXA Tem, gov.br, iFood, Inter, Itaú, Mercado Pago, Nubank, PagBank, PicPay, Shopee e 99). Os arquivos foram conferidos com os SVGs correspondentes na revisão registrada em `metadata/sources.json`.
+Há 49 SVGs originais importados: 21 do Lawnicons e 28 do Arcticons. O lote Arcticons inclui Amazon Shopping, Telegram, Banco do Brasil, Discord, Facebook, Messenger, Chrome, Gmail, Google Maps, Instagram, Inter, Itaú, LinkedIn, Mercado Pago, Netflix, Nubank, PayPal, Pinterest, Reddit, Spotify, Shopee, Snapchat, TikTok, X, Uber, Waze, WhatsApp, Wish e YouTube. Os 28 arquivos foram copiados sem modificações da revisão registrada em `metadata/sources.json`.
 
 Os metadados de cada ícone registram a fonte, arquivo de origem, revisão imutável, licença, atribuição, package name e SHA-256 dos bytes distribuídos. O catálogo usa esses hashes para permitir a verificação do arquivo após o download.
 
@@ -75,11 +75,11 @@ A seleção prioriza coleções com ícones de aplicativos e marcas, não biblio
 | Phosphor Icons | Excluída por escopo: catálogo geral de ícones de interface; licença MIT e revisão registradas | 0 |
 | Iconoir | Excluída por escopo: biblioteca geral de ícones de interface; licença MIT e revisão registradas | 0 |
 | Myna UI Icons | Excluída por escopo: biblioteca geral de ícones de interface; licença MIT e revisão registradas | 0 |
-| Arcticons | Candidata prioritária: pacote Android com mais de 15 mil ícones de aplicativos; validar licença da arte, atribuição e package names antes de importar | 0 |
-| Simple Icons | Candidata prioritária: logos de marcas e serviços; verificar licença individual de cada ícone antes de importar | 0 |
+| Arcticons | Selecionada; 28 SVGs de aplicativos importados, com licença CC BY-SA 4.0 e package names conferidos | 28 |
+| Simple Icons | Avaliada; sem importação porque os logos selecionados não tinham licença individual explícita | 0 |
 
 As revisões imutáveis e os detalhes de licença estão em `metadata/sources.json`. A licença MIT de Phosphor, Iconoir e Myna foi conferida nos respectivos repositórios oficiais. A pesquisa dessas coleções foi encerrada sem importar assets, pois não atendem ao foco atual.
 
-**Atenção às licenças:** o repositório Simple Icons é CC0-1.0, mas seu próprio aviso legal esclarece que ícones individuais podem ter licenças diferentes. Portanto, não presumimos que todos os logos sejam CC0. Em Arcticons, a licença do código do aplicativo Android não deve ser confundida com a licença dos desenhos; a arte deve ser validada separadamente e as obrigações de CC BY-SA 4.0 precisam ser preservadas.
+**Atenção às licenças:** o repositório Simple Icons é CC0-1.0, mas seu próprio aviso legal esclarece que ícones individuais podem ter licenças diferentes. Portanto, não presumimos que todos os logos sejam CC0. Em Arcticons, a licença do código do aplicativo Android não deve ser confundida com a licença dos desenhos; importamos apenas os SVGs de arte sob CC BY-SA 4.0, preservando a atribuição e a referência da revisão.
 
-Nenhuma coleção é importada em massa. Para Arcticons e Simple Icons, a próxima etapa é selecionar aplicativos relevantes, confirmar cada asset e sua licença, conferir package names oficiais e só então importar os arquivos aprovados.
+Nenhuma coleção é importada em massa. Para Simple Icons, a seleção permanece suspensa até que haja licença individual explícita ou autorização clara para cada logo.
