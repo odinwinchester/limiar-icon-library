@@ -66,4 +66,6 @@ Licenças de copyright de coleções não concedem automaticamente direitos sobr
 
 ## Estado das demais coleções
 
-Fluent UI, Phosphor, Iconoir, Myna UI Icons e Arcticons permanecem pendentes de seleção e validação individual. A licença do código de um aplicativo não deve ser confundida com a licença de seus desenhos ou assets.
+Fluent UI System Icons: licença MIT conferida e revisão fixada em `a3de63245b4fa49c30e20d9838593a105affe774`. A coleção contém ícones gerais de interface/sistema, não logos de marcas de aplicativos. A seleção está em andamento; nenhum asset Fluent UI foi importado ainda. Candidatos para avaliação: apps/pastas, grade, início, configurações, busca, fixar/desafixar, editar, excluir, wallpaper/imagem, navegação e ações.
+
+Phosphor, Iconoir, Myna UI Icons e Arcticons permanecem pendentes de seleção e validação individual. A licença do código de um aplicativo não deve ser confundida com a licença de seus desenhos ou assets.
