@@ -121,6 +121,12 @@
       "app_id": "99",
       "source": "Lawnicons appfilter.xml",
       "status": "verified"
+    },
+    {
+      "package_name": "com.discord",
+      "app_id": "discord",
+      "source": "Lawnicons appfilter.xml",
+      "status": "verified"
     }
   ],
   "unmapped_apps": []
