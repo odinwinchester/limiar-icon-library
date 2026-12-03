@@ -41,6 +41,7 @@ Mapeamentos do primeiro lote Lawnicons, verificados no `appfilter.xml` da fonte:
 | PicPay | `com.picpay` |
 | Shopee | `com.shopee.br` |
 | 99 | `com.taxis99` |
+| Discord | `com.discord` |
 
 ## Ícones importados
 

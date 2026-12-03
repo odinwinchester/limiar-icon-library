@@ -1,47 +1,56 @@
 # Licenças e atribuições
 
-Este documento resume as fontes usadas ou avaliadas. A licença efetiva deve ser conferida no contexto de cada arquivo e de eventuais avisos específicos; não presumimos que todos os arquivos de uma coleção tenham necessariamente a mesma situação.
+Este documento descreve as licenças das coleções efetivamente importadas e das coleções avaliadas. A licença aplicável a cada arquivo também está registrada no catálogo e no metadado individual. Não presumimos que uma licença de código-fonte se aplique automaticamente aos desenhos ou marcas.
 
-## Fontes e situação
+## Estado das coleções
 
-| Fonte | Licença declarada | Escopo considerado | Situação |
-|---|---|---|---|
-| Lawnicons | Apache-2.0 | Ícones específicos de aplicativos | **Importados:** vinte SVGs originais em `apps/`; texto da licença em `licenses/Apache-2.0/LAWNICONS.txt` |
-| Fluent UI System Icons | MIT | Ícones de sistema/interface | Pendente de seleção |
-| Phosphor | MIT | Ícones de interface | Pendente de seleção |
-| Iconoir | MIT | Ícones de interface | Pendente de seleção |
-| Myna UI Icons | MIT (a confirmar no repositório e nos arquivos selecionados) | Ícones de interface | Pendente de validação |
-| Arcticons | CC BY-SA 4.0 para os desenhos; GPL-3.0 para o código do aplicativo | Somente os desenhos estão em consideração | Pendente de seleção e atribuição |
+| Fonte | Licença dos assets considerados | Escopo | Situação | Assets |
+|---|---|---|---|---:|
+| Lawnicons | Apache-2.0 | Ícones específicos de aplicativos | Importados sem modificação; licença e origem registradas | 21 |
+| Arcticons | CC BY-SA 4.0 para os desenhos | Ícones específicos de aplicativos | Importados sem modificação; atribuição, revisão e origem registradas | 29 |
+| Fluent UI System Icons | MIT | Ícones genéricos de interface/sistema | Excluída por escopo; nenhum asset importado | 0 |
+| Phosphor Icons | MIT | Ícones genéricos de interface | Excluída por escopo; nenhum asset importado | 0 |
+| Iconoir | MIT | Ícones genéricos de interface | Excluída por escopo; nenhum asset importado | 0 |
+| Myna UI Icons | MIT | Ícones genéricos de interface | Excluída por escopo; nenhum asset importado | 0 |
+| Simple Icons | CC0-1.0 no repositório; licenças individuais podem variar | Logos de marcas | Avaliada; sem importação enquanto a licença individual de cada logo selecionado não estiver confirmada | 0 |
 
-## Lawnicons — 20 ícones importados
+Total atual: **50 SVGs**, sendo **21 Lawnicons** e **29 Arcticons**, distribuídos por **37 aplicativos**.
 
-Foram importados sem alteração os SVGs de TikTok, WhatsApp, Instagram, Facebook, YouTube, Telegram, Banco do Brasil, Bradesco, C6 Bank, CAIXA Tem, gov.br, iFood, Inter, Itaú, Mercado Pago, Nubank, PagBank, PicPay, Shopee e 99. Cada pasta contém o SVG e seu `metadata.json`, com atribuição a **Lawnicons contributors**, URL do repositório, caminho do arquivo de origem, revisão upstream, licença Apache-2.0, package name e SHA-256.
+## Lawnicons — 21 ícones importados
+
+Foram importados sem alteração os SVGs de 99, Amazon? No: 99, TikTok, WhatsApp, Instagram, Facebook, YouTube, Telegram, Banco do Brasil, Bradesco, C6 Bank, CAIXA Tem, gov.br, iFood, Inter, Itaú, Mercado Pago, Nubank, PagBank, PicPay, Shopee e Discord.
 
 A revisão upstream registrada é:
 
 `0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7`
 
-O texto integral da Apache License 2.0 está em `licenses/Apache-2.0/LAWNICONS.txt`. A redistribuição deve continuar acompanhada da licença e dos avisos aplicáveis. Se um arquivo NOTICE aplicável for identificado na fonte, seus avisos também deverão ser preservados.
+A licença Apache-2.0 integral está em `licenses/Apache-2.0/LAWNICONS.txt`. Os metadados individuais registram a atribuição a Lawnicons contributors, o repositório, o caminho original, a revisão, o package name, a licença e o SHA-256. Os avisos de copyright, condições da licença e eventuais avisos NOTICE aplicáveis devem acompanhar a redistribuição.
+
+## Arcticons — 29 ícones importados
+
+Foram importados sem alteração os desenhos de Amazon Shopping, Telegram, Banco do Brasil, Discord, Facebook, Messenger, Chrome, Gmail, Google Maps, Instagram, Inter, Itaú, LinkedIn, Mercado Pago, Netflix, Nubank, PayPal, Pinterest, Reddit, Spotify, Shopee, Snapchat, TikTok, X, Uber, Waze, WhatsApp, Wish e YouTube.
+
+A revisão upstream registrada é:
+
+`59b2dd8bb5a4c1338466fb11bffc25b41f4d9992`
+
+A licença dos desenhos é **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**. O texto/referência legal está em `licenses/CC-BY-SA-4.0/ARCTICONS-ICONS-LICENSE-URL.txt`; o código-fonte do aplicativo Arcticons está sob GPL-3.0, mas **não foi importado** nesta biblioteca.
+
+Os metadados atribuem os desenhos a Arcticons contributors e apontam para o arquivo original e revisão imutável. Quando o autor individual não está identificado nos metadados upstream, a atribuição permanece no nível dos contribuidores do projeto, sem inventar autoria individual. Redistribuições devem preservar a atribuição, o link da licença e os avisos fornecidos; adaptações distribuídas devem observar a cláusula ShareAlike.
+
+## Coleções excluídas por escopo
+
+Fluent UI System Icons, Phosphor, Iconoir e Myna UI foram avaliadas como bibliotecas de ícones gerais de interface/sistema, não como fontes prioritárias de logos de aplicativos. As licenças MIT e revisões consultadas estão registradas em `metadata/sources.json` e os textos de licença arquivados em `licenses/MIT/`. Nenhum asset dessas coleções foi copiado para `apps/`.
+
+Simple Icons foi avaliada como fonte de logos. Embora o repositório declare CC0-1.0, seu aviso legal ressalva que ícones individuais podem ter licenças próprias. Por isso, nenhum logo foi importado sem confirmação explícita da licença individual ou autorização adequada.
 
 ## Regras de conformidade
 
-- **MIT:** preservar o aviso de copyright e o texto da licença junto às cópias ou partes substanciais.
-- **Apache-2.0:** fornecer cópia da licença, preservar avisos aplicáveis, marcar arquivos modificados e reproduzir avisos de NOTICE quando existirem.
-- **CC BY-SA 4.0:** atribuir criadores, manter avisos fornecidos, indicar modificações e fornecer link/texto da licença. Material adaptado distribuído deve respeitar ShareAlike.
-- **GPL-3.0:** não estamos importando o código do aplicativo Arcticons nesta etapa; a licença GPL do código não deve ser confundida com a licença CC BY-SA dos desenhos.
-
-## Marcas e logotipos
-
-Uma licença de copyright de uma coleção não concede automaticamente direitos de marca. Ícones que representem marcas, produtos ou serviços serão avaliados individualmente. A biblioteca não deve afirmar que um ícone é oficial ou endossado pelo titular da marca.
+- **Apache-2.0:** incluir cópia da licença, preservar avisos aplicáveis, reproduzir avisos NOTICE pertinentes e indicar alterações quando houver.
+- **CC BY-SA 4.0:** atribuir a fonte/criador quando identificado, preservar avisos, fornecer link para a licença e indicar modificações; adaptações distribuídas devem respeitar ShareAlike.
+- **MIT:** preservar aviso de copyright e texto da licença junto a cópias ou partes substanciais.
+- A licença de copyright de uma coleção **não concede automaticamente direitos de marca**. A biblioteca não afirma que os ícones são oficiais nem que existe endosso dos titulares das marcas.
 
 ## Registro por arquivo
 
-Cada entrada publicada deve apontar para:
-- fonte e URL de origem;
-- revisão imutável da fonte;
-- autor/crédito quando disponível;
-- licença efetiva do arquivo;
-- indicação de modificações;
-- caminho do arquivo e hash SHA-256.
-
-Consulte também `metadata/sources.json`, `metadata/package-mapping.json` e os metadados em cada pasta de aplicativo.
+Cada entrada publicada deve apontar para a fonte e arquivo de origem, revisão imutável, atribuição, licença efetiva, indicação de modificações, caminho publicado, package name e hash SHA-256. Consulte `catalog.json`, `metadata/sources.json`, `metadata/package-mapping.json` e os arquivos de metadados em cada pasta de aplicativo.
