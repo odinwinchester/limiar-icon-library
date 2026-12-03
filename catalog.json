@@ -309,6 +309,21 @@
       "metadata": "apps/99/metadata.json",
       "sha256": "beda092dda80f182c11d1bf20efb2020bb6ff56e2dd691c13e654383b8c3414a",
       "availability": "ready"
+    },
+    {
+      "id": "discord-lawnicons",
+      "app_id": "discord",
+      "name": "Discord",
+      "package_names": [
+        "com.discord"
+      ],
+      "style": "monochrome_outline",
+      "source": "lawnicons",
+      "license": "Apache-2.0",
+      "file": "apps/discord/lawnicons.svg",
+      "metadata": "apps/discord/metadata.json",
+      "sha256": "68b71b8ef29c29ce99a2e1f52ac8d87e5e1e728ce347353c61cb4d93d5bd8678",
+      "availability": "ready"
     }
   ],
   "collections": []
