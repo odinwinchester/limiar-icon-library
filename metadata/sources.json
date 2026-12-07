@@ -83,6 +83,18 @@
       "import_status": "reviewed_no_assets_imported_license_unconfirmed",
       "imported_assets": 0,
       "note": "Reviewed the official brand catalog and disclaimer. The repository is CC0, but the disclaimer states individual icons may have separate licenses. The selected popular app/brand entries had no explicit individual license field, so none were imported; no blanket CC0 assumption was made."
+    },
+    {
+      "id": "templarian-windowsicons",
+      "name": "WindowsIcons — Templarian",
+      "repository": "https://github.com/Templarian/WindowsIcons",
+      "license": "CC-BY-ND-3.0",
+      "license_file": "upstream: WindowsPhone/license.txt",
+      "source_revision": "master (reviewed 2026-12-07; pin exact commit before any future asset use)",
+      "content_scope": "Windows Phone / Windows RT icon set; primarily generic app-bar glyphs, with some named software marks.",
+      "import_status": "evaluated_excluded_no_derivatives_and_redistribution_restriction",
+      "imported_assets": 0,
+      "note": "Upstream license links to CC BY-ND 3.0 and states no derived works; its license file also says not to redistribute the entire package without contacting the author. It separately excludes copyrighted logos such as Skype, Facebook and Twitter from the general license. Therefore no SVG was copied, recolored, converted as a derivative, or added to the launcher catalog. Reconsider only with explicit permission or a clearly compatible asset-specific grant."
     }
   ]
 }
