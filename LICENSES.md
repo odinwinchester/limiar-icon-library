@@ -13,6 +13,7 @@ Este documento descreve as licenças das coleções efetivamente importadas e da
 | Iconoir | MIT | Ícones genéricos de interface | Excluída por escopo; nenhum asset importado | 0 |
 | Myna UI Icons | MIT | Ícones genéricos de interface | Excluída por escopo; nenhum asset importado | 0 |
 | Simple Icons | CC0-1.0 no repositório; licenças individuais podem variar | Logos de marcas | Avaliada; sem importação enquanto a licença individual de cada logo selecionado não estiver confirmada | 0 |
+| WindowsIcons — Templarian | CC BY-ND 3.0 (conforme `WindowsPhone/license.txt`) | Glifos Windows Phone e alguns logos de software | Excluída: sem obras derivadas e com restrição expressa à redistribuição do pacote completo sem contato com o autor | 0 |
 
 Total atual: **50 SVGs**, sendo **21 Lawnicons** e **29 Arcticons**, distribuídos por **37 aplicativos**.
 
@@ -54,3 +55,8 @@ Simple Icons foi avaliada como fonte de logos. Embora o repositório declare CC0
 ## Registro por arquivo
 
 Cada entrada publicada deve apontar para a fonte e arquivo de origem, revisão imutável, atribuição, licença efetiva, indicação de modificações, caminho publicado, package name e hash SHA-256. Consulte `catalog.json`, `metadata/sources.json`, `metadata/package-mapping.json` e os arquivos de metadados em cada pasta de aplicativo.
+
+
+## WindowsIcons — Templarian (avaliada, não importada)
+
+O projeto WindowsIcons é uma referência visual relevante para a estética Windows Phone e disponibiliza SVGs. Entretanto, seu próprio `WindowsPhone/license.txt` aponta para CC BY-ND 3.0, proíbe obras derivadas e orienta que o pacote completo não seja redistribuído sem contato prévio com o autor. O mesmo arquivo ressalva que logos de terceiros (incluindo Skype, Facebook e Twitter) não estão cobertos pela licença geral. Assim, esta biblioteca registra a fonte apenas para rastreabilidade e referência visual: **nenhum asset foi copiado, alterado, convertido ou incluído**. Qualquer uso futuro de arquivos exige autorização ou licença específica compatível.
