@@ -16,7 +16,7 @@
   },
   "summary": {
     "target_apps": 100,
-    "currently_imported_apps": 36,
+    "currently_imported_apps": 37,
     "available_in_lawnicons": 85,
     "available_in_arcticons": 84,
     "available_in_either_source": 85,
@@ -151,8 +151,10 @@
         "lawnicons",
         "arcticons"
       ],
-      "library_status": "available_upstream_not_imported",
-      "imported_sources": []
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
     },
     {
       "priority": "alta",
