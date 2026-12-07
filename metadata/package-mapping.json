@@ -202,7 +202,7 @@
     },
     {
       "package_name": "com.twitter.android",
-      "app_id": "twitter",
+      "app_id": "x",
       "source": "Arcticons appfilter.xml",
       "status": "verified"
     },
