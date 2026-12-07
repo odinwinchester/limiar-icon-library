@@ -78,9 +78,13 @@ A seleção prioriza coleções com ícones de aplicativos e marcas, não biblio
 | Myna UI Icons | Excluída por escopo: biblioteca geral de ícones de interface; licença MIT e revisão registradas | 0 |
 | Arcticons | Selecionada; 29 SVGs de aplicativos importados, com licença CC BY-SA 4.0 e package names conferidos | 29 |
 | Simple Icons | Avaliada; sem importação porque os logos selecionados não tinham licença individual explícita | 0 |
+| WindowsIcons — Templarian | Avaliada; excluída por restrição NoDerivatives e condição de redistribuição do pacote; nenhum asset importado | 0 |
 
 As revisões imutáveis e os detalhes de licença estão em `metadata/sources.json`. A licença MIT de Phosphor, Iconoir e Myna foi conferida nos respectivos repositórios oficiais. A pesquisa dessas coleções foi encerrada sem importar assets, pois não atendem ao foco atual.
 
 **Atenção às licenças:** o repositório Simple Icons é CC0-1.0, mas seu próprio aviso legal esclarece que ícones individuais podem ter licenças diferentes. Portanto, não presumimos que todos os logos sejam CC0. Em Arcticons, a licença do código do aplicativo Android não deve ser confundida com a licença dos desenhos; importamos apenas os SVGs de arte sob CC BY-SA 4.0, preservando a atribuição e a referência da revisão.
 
 Nenhuma coleção é importada em massa. Para Simple Icons, a seleção permanece suspensa até que haja licença individual explícita ou autorização clara para cada logo.
+
+
+**WindowsIcons — Templarian:** a coleção é visualmente relevante por usar a linguagem do Windows Phone, mas a licença indicada pelo próprio projeto é CC BY-ND 3.0 e o arquivo `WindowsPhone/license.txt` pede contato antes de redistribuir o pacote completo. A licença também ressalva logos protegidos de terceiros. Por isso, a coleção foi catalogada como referência visual, mas nenhum arquivo foi copiado, recolorido, convertido ou distribuído. Uma futura importação depende de autorização expressa ou de uma concessão específica compatível.
