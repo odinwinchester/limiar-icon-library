@@ -674,7 +674,7 @@
     },
     {
       "id": "twitter-arcticons",
-      "app_id": "twitter",
+      "app_id": "x",
       "name": "X",
       "package_names": [
         "com.twitter.android"
