@@ -1,0 +1,1373 @@
+{
+  "audit_version": 1,
+  "created_at": "2026-12-07",
+  "purpose": "Coverage inventory for a 100-app Brazilian shortlist. This is a source-coverage audit, not a claim that all package IDs are installed on the user's device.",
+  "sources": {
+    "lawnicons": {
+      "revision": "0fc2ec66bb734cc352f3ef2f7fd36b20c1ee9cb7",
+      "appfilter": "app/assets/appfilter.xml",
+      "license": "Apache-2.0"
+    },
+    "arcticons": {
+      "revision": "59b2dd8bb5a4c1338466fb11bffc25b41f4d9992",
+      "appfilter": "app/src/main/res/xml/appfilter.xml",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  "summary": {
+    "target_apps": 100,
+    "currently_imported_apps": 36,
+    "available_in_lawnicons": 85,
+    "available_in_arcticons": 84,
+    "available_in_either_source": 85,
+    "no_match_in_pinned_sources": 15,
+    "package_ids_needing_verification": 15
+  },
+  "status_legend": {
+    "imported": "Icon asset already exists in catalog.json and apps/.",
+    "available_upstream_not_imported": "Exact package appears in at least one pinned upstream appfilter; asset is not yet imported.",
+    "no_match_in_pinned_sources": "No exact package match in the two pinned appfilters; seek another source or create a Limiar-style app icon after rights review.",
+    "unverified_needs_package_check": "Package did not appear in pinned appfilters and is not already in package-mapping.json; do not treat it as confirmed."
+  },
+  "apps": [
+    {
+      "priority": "alta",
+      "name": "WhatsApp",
+      "app_id": "whatsapp",
+      "package_name": "com.whatsapp",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Instagram",
+      "app_id": "instagram",
+      "package_name": "com.instagram.android",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Facebook",
+      "app_id": "facebook",
+      "package_name": "com.facebook.katana",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Messenger",
+      "app_id": "messenger",
+      "package_name": "com.facebook.orca",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "TikTok",
+      "app_id": "tiktok",
+      "package_name": "com.zhiliaoapp.musically",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Telegram",
+      "app_id": "telegram",
+      "package_name": "org.telegram.messenger",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Discord",
+      "app_id": "discord",
+      "package_name": "com.discord",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "X",
+      "app_id": "x",
+      "package_name": "com.twitter.android",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "Snapchat",
+      "app_id": "snapchat",
+      "package_name": "com.snapchat.android",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Pinterest",
+      "app_id": "pinterest",
+      "package_name": "com.pinterest",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Reddit",
+      "app_id": "reddit",
+      "package_name": "com.reddit.frontpage",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "LinkedIn",
+      "app_id": "linkedin",
+      "package_name": "com.linkedin.android",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Threads",
+      "app_id": "threads",
+      "package_name": "com.instagram.barcelona",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "Kwai",
+      "app_id": "kwai",
+      "package_name": "com.kwai.video",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "CapCut",
+      "app_id": "capcut",
+      "package_name": "com.lemon.lvoverseas",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "YouTube",
+      "app_id": "youtube",
+      "package_name": "com.google.android.youtube",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "YouTube Music",
+      "app_id": "youtube-music",
+      "package_name": "com.google.android.apps.youtube.music",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "Chrome",
+      "app_id": "chrome",
+      "package_name": "com.android.chrome",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Gmail",
+      "app_id": "gmail",
+      "package_name": "com.google.android.gm",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Google Maps",
+      "app_id": "google-maps",
+      "package_name": "com.google.android.apps.maps",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Google Drive",
+      "app_id": "google-drive",
+      "package_name": "com.google.android.apps.docs",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "Google Fotos",
+      "app_id": "google-photos",
+      "package_name": "com.google.android.apps.photos",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "Google Meet",
+      "app_id": "google-meet",
+      "package_name": "com.google.android.apps.meetings",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "Google",
+      "app_id": "google",
+      "package_name": "com.google.android.googlequicksearchbox",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "Google Agenda",
+      "app_id": "google-calendar",
+      "package_name": "com.google.android.calendar",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "Nubank",
+      "app_id": "nubank",
+      "package_name": "com.nu.production",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Banco Inter",
+      "app_id": "inter",
+      "package_name": "br.com.intermedium",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Itaú",
+      "app_id": "itau",
+      "package_name": "com.itau",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Banco do Brasil",
+      "app_id": "banco-do-brasil",
+      "package_name": "br.com.bb.android",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Bradesco",
+      "app_id": "bradesco",
+      "package_name": "com.bradesco",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Santander",
+      "app_id": "santander",
+      "package_name": "br.com.santander.app",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "C6 Bank",
+      "app_id": "c6-bank",
+      "package_name": "com.c6bank.app",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "PicPay",
+      "app_id": "picpay",
+      "package_name": "com.picpay",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "PagBank",
+      "app_id": "pagbank",
+      "package_name": "br.com.uol.ps.myaccount",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Mercado Pago",
+      "app_id": "mercado-pago",
+      "package_name": "com.mercadopago.wallet",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "CAIXA Tem",
+      "app_id": "caixa-tem",
+      "package_name": "br.gov.caixa.tem",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "gov.br",
+      "app_id": "gov-br",
+      "package_name": "br.gov.meugovbr",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons"
+      ]
+    },
+    {
+      "priority": "alta",
+      "name": "Neon",
+      "app_id": "neon",
+      "package_name": "br.com.neon",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "Banco PAN",
+      "app_id": "banco-pan",
+      "package_name": "br.com.bancopan.mobile",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "BTG Pactual",
+      "app_id": "btg-pactual",
+      "package_name": "com.btgpactual.digital",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "XP Investimentos",
+      "app_id": "xp",
+      "package_name": "br.com.xpi.xp",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "Rico",
+      "app_id": "rico",
+      "package_name": "br.com.rico",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "RecargaPay",
+      "app_id": "recargapay",
+      "package_name": "com.recargapay",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "Sicredi",
+      "app_id": "sicredi",
+      "package_name": "br.com.sicredi",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "alta",
+      "name": "Sicoob",
+      "app_id": "sicoob",
+      "package_name": "br.com.sicoobnet",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Mercado Livre",
+      "app_id": "mercado-livre",
+      "package_name": "com.mercadolibre",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Shopee",
+      "app_id": "shopee",
+      "package_name": "com.shopee.br",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons",
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "média",
+      "name": "Amazon Shopping",
+      "app_id": "amazon",
+      "package_name": "com.amazon.mShop.android.shopping",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "média",
+      "name": "Magalu",
+      "app_id": "magalu",
+      "package_name": "com.luizalabs.mlapp",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Shein",
+      "app_id": "shein",
+      "package_name": "com.zzkko",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "AliExpress",
+      "app_id": "aliexpress",
+      "package_name": "com.alibaba.aliexpresshd",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Temu",
+      "app_id": "temu",
+      "package_name": "com.einnovation.temu",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "OLX",
+      "app_id": "olx",
+      "package_name": "com.olx.olx",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Enjoei",
+      "app_id": "enjoei",
+      "package_name": "br.com.enjoei.app",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Renner",
+      "app_id": "renner",
+      "package_name": "br.com.lojasrenner",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "iFood",
+      "app_id": "ifood",
+      "package_name": "br.com.brainweb.ifood",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons"
+      ]
+    },
+    {
+      "priority": "média",
+      "name": "Rappi",
+      "app_id": "rappi",
+      "package_name": "com.grability.rappi",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Zé Delivery",
+      "app_id": "ze-delivery",
+      "package_name": "com.cerveceriadobrasil.zedelivery",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "McDonald's",
+      "app_id": "mcdonalds",
+      "package_name": "com.mcdonalds.app",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Burger King",
+      "app_id": "burger-king",
+      "package_name": "com.bk.app",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Starbucks",
+      "app_id": "starbucks",
+      "package_name": "com.starbucks.br",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "99",
+      "app_id": "99",
+      "package_name": "com.taxis99",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "lawnicons"
+      ]
+    },
+    {
+      "priority": "média",
+      "name": "Uber",
+      "app_id": "uber",
+      "package_name": "com.ubercab",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "média",
+      "name": "Waze",
+      "app_id": "waze",
+      "package_name": "com.waze",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "média",
+      "name": "Moovit",
+      "app_id": "moovit",
+      "package_name": "com.tranzmate",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "BlaBlaCar",
+      "app_id": "blablacar",
+      "package_name": "com.blablacar",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "LATAM",
+      "app_id": "latam",
+      "package_name": "com.latam.passenger",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Azul",
+      "app_id": "azul",
+      "package_name": "com.azulairlines",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "GOL",
+      "app_id": "gol",
+      "package_name": "com.voegol.mobile",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Spotify",
+      "app_id": "spotify",
+      "package_name": "com.spotify.music",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "média",
+      "name": "Netflix",
+      "app_id": "netflix",
+      "package_name": "com.netflix.mediaclient",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "média",
+      "name": "Prime Video",
+      "app_id": "prime-video",
+      "package_name": "com.amazon.avod.thirdpartyclient",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Disney+",
+      "app_id": "disney-plus",
+      "package_name": "com.disney.disneyplus",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Max",
+      "app_id": "max",
+      "package_name": "com.wbd.stream",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "média",
+      "name": "Globoplay",
+      "app_id": "globoplay",
+      "package_name": "com.globo.globotv",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Crunchyroll",
+      "app_id": "crunchyroll",
+      "package_name": "com.crunchyroll.crunchyroid",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Twitch",
+      "app_id": "twitch",
+      "package_name": "tv.twitch.android.app",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Deezer",
+      "app_id": "deezer",
+      "package_name": "deezer.android.app",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "VLC",
+      "app_id": "vlc",
+      "package_name": "org.videolan.vlc",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Outlook",
+      "app_id": "outlook",
+      "package_name": "com.microsoft.office.outlook",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "OneDrive",
+      "app_id": "onedrive",
+      "package_name": "com.microsoft.skydrive",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Microsoft Teams",
+      "app_id": "teams",
+      "package_name": "com.microsoft.teams",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Zoom",
+      "app_id": "zoom",
+      "package_name": "us.zoom.videomeetings",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Firefox",
+      "app_id": "firefox",
+      "package_name": "org.mozilla.firefox",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Brave",
+      "app_id": "brave",
+      "package_name": "com.brave.browser",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Adobe Acrobat",
+      "app_id": "adobe-acrobat",
+      "package_name": "com.adobe.reader",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Canva",
+      "app_id": "canva",
+      "package_name": "com.canva.editor",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Notion",
+      "app_id": "notion",
+      "package_name": "notion.id",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Dropbox",
+      "app_id": "dropbox",
+      "package_name": "com.dropbox.android",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Carteira Digital de Trânsito",
+      "app_id": "cdt",
+      "package_name": "br.gov.serpro.cnhe",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Meu INSS",
+      "app_id": "meu-inss",
+      "package_name": "br.gov.dataprev.meuinss",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Conecte SUS",
+      "app_id": "conecte-sus",
+      "package_name": "br.gov.datasus.guardioes",
+      "package_status": "unverified_needs_package_check",
+      "source_matches": [],
+      "library_status": "no_match_in_pinned_sources",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "e-Título",
+      "app_id": "e-titulo",
+      "package_name": "br.jus.tse.eleitoral.etitulo",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Serasa",
+      "app_id": "serasa",
+      "package_name": "br.com.serasaexperian.consumidor",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "PayPal",
+      "app_id": "paypal",
+      "package_name": "com.paypal.android.p2pmobile",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "complementar",
+      "name": "Wish",
+      "app_id": "wish",
+      "package_name": "com.contextlogic.wish",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "imported",
+      "imported_sources": [
+        "arcticons"
+      ]
+    },
+    {
+      "priority": "complementar",
+      "name": "Google Wallet",
+      "app_id": "google-wallet",
+      "package_name": "com.google.android.apps.walletnfcrel",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Google One",
+      "app_id": "google-one",
+      "package_name": "com.google.android.apps.subscriptions.red",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Microsoft Authenticator",
+      "app_id": "microsoft-authenticator",
+      "package_name": "com.azure.authenticator",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    },
+    {
+      "priority": "complementar",
+      "name": "Samsung Wallet",
+      "app_id": "samsung-wallet",
+      "package_name": "com.samsung.android.spay",
+      "package_status": "confirmed_in_pinned_appfilter",
+      "source_matches": [
+        "lawnicons",
+        "arcticons"
+      ],
+      "library_status": "available_upstream_not_imported",
+      "imported_sources": []
+    }
+  ]
+}
